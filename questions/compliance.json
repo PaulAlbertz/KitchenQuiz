@@ -1,0 +1,57 @@
+[
+  {
+    "id":"enwg49","source":"slides/49enwg.html","correct":2,
+    "de":{"topic":"§ 49 EnWG","question":"Was fordert § 49 EnWG für Energieanlagen?","answers":["Immer kostenlose Netznutzung","Ausschließlich Inselbetrieb","Sichere Errichtung und sicheren Betrieb","Eine Mindestgröße von 1 MW"]},
+    "en":{"topic":"Section 49 EnWG","question":"What does Section 49 EnWG require for energy installations?","answers":["Always free grid use","Exclusively island operation","Safe construction and operation","A minimum size of 1 MW"]}
+  },
+  {
+    "id":"laws-chain","source":"slides/laws.html","correct":3,
+    "de":{"topic":"Netzanschluss","question":"Was bildet beim Netzanschluss eine zusammenhängende Nachweiskette?","answers":["Nur Logo und Seriennummer","Nur Preis und Lieferzeit","Nur Farbe und Stellfläche","Gesetze, Regeln, Zertifikate und Nachweise"]},
+    "en":{"topic":"Grid connection","question":"What forms a connected compliance chain for grid connection?","answers":["Only logo and serial number","Only price and delivery time","Only colour and footprint","Laws, rules, certificates and evidence"]}
+  },
+  {
+    "id":"nelev-proof","source":"slides/nelev.html","correct":0,
+    "de":{"topic":"NELEV","question":"Was regelt die NELEV im Netzanschlussprozess?","answers":["Den Nachweis technischer Konformität","Die Farbe von Zählerschränken","Den Verkaufspreis jeder Batterie","Die Vergabe von RFID-Karten"]},
+    "en":{"topic":"NELEV","question":"What does NELEV regulate in the grid connection process?","answers":["Evidence of technical conformity","The colour of meter cabinets","The selling price of every battery","The allocation of RFID cards"]}
+  },
+  {
+    "id":"eaav-config","source":"slides/eaav.html","correct":1,
+    "de":{"topic":"Konfigurationsnachweis","question":"Was muss zusätzlich zum Zertifikat für den tatsächlichen Betrieb nachgewiesen werden?","answers":["Die Farbe des Gehäuses","Die Verwendung zertifizierter Parameter","Die Bildschirmgröße des Portals","Der private Stromverbrauch des Installateurs"]},
+    "en":{"topic":"Configuration evidence","question":"What must be demonstrated for actual operation in addition to the certificate?","answers":["The enclosure colour","The use of certified parameters","The portal's screen size","The installer's private electricity consumption"]}
+  },
+  {
+    "id":"gapp-purpose","source":"slides/GAPP.html","correct":2,
+    "de":{"topic":"GAPP","question":"Welche Lücke schließt der GAPP-Nachweis?","answers":["Zwischen Netzpreis und Verkaufspreis","Zwischen zwei Batteriezellen","Zwischen Zertifizierung und Feldkonfiguration","Zwischen zwei Dachflächen"]},
+    "en":{"topic":"GAPP","question":"Which gap does GAPP evidence close?","answers":["Between grid price and selling price","Between two battery cells","Between certification and field configuration","Between two roof areas"]}
+  },
+  {
+    "id":"tab-publisher","source":"slides/tabtar.html","correct":3,
+    "de":{"topic":"TAR und TAB","question":"Wer veröffentlicht die Technischen Anschlussbedingungen (TAB)?","answers":["Jeder Endkunde","Der Wallbox-Nutzer","Ausschließlich der Batteriehersteller","Der jeweilige Netzbetreiber"]},
+    "en":{"topic":"Connection rules","question":"Who publishes the technical connection conditions (TAB)?","answers":["Every end customer","The wallbox user","Only the battery manufacturer","The respective grid operator"]}
+  },
+  {
+    "id":"vde4105","source":"slides/vde4105.html","correct":0,
+    "de":{"topic":"VDE-AR-N 4105","question":"Für welche Spannungsebene gilt die VDE-AR-N 4105?","answers":["Niederspannung","Mittelspannung","Hochspannung","Höchstspannung"]},
+    "en":{"topic":"VDE-AR-N 4105","question":"Which voltage level does VDE-AR-N 4105 cover?","answers":["Low voltage","Medium voltage","High voltage","Extra-high voltage"]}
+  },
+  {
+    "id":"vde4110","source":"slides/vde4110.html","correct":1,
+    "de":{"topic":"VDE-AR-N 4110","question":"Welche Anschlussregel ist für die Mittelspannung maßgeblich?","answers":["VDE-AR-N 4105","VDE-AR-N 4110","VDE-AR-N 4120","OCPP 1.6J"]},
+    "en":{"topic":"VDE-AR-N 4110","question":"Which connection rule applies to medium voltage?","answers":["VDE-AR-N 4105","VDE-AR-N 4110","VDE-AR-N 4120","OCPP 1.6J"]}
+  },
+  {
+    "id":"vde4120","source":"slides/vde4120.html","correct":2,
+    "de":{"topic":"VDE-AR-N 4120","question":"Für welches Netz gilt die VDE-AR-N 4120 typischerweise?","answers":["Das 230-V-Hausnetz","Das USB-Netz","Das 110-kV-Netz","Das CAN-Netz"]},
+    "en":{"topic":"VDE-AR-N 4120","question":"To which grid does VDE-AR-N 4120 typically apply?","answers":["The 230 V household grid","The USB network","The 110 kV grid","The CAN network"]}
+  },
+  {
+    "id":"vde4141","source":"slides/vde4141.html","correct":3,
+    "de":{"topic":"VDE-AR-N 4141","question":"Welche Zusammenarbeit regelt die VDE-AR-N 4141?","answers":["Zwischen Fahrzeug und Wallbox","Zwischen Käufer und Installateur","Zwischen zwei Batteriemodulen","Zwischen Verteil- und Übertragungsnetzbetreibern"]},
+    "en":{"topic":"VDE-AR-N 4141","question":"Which cooperation does VDE-AR-N 4141 regulate?","answers":["Between vehicle and wallbox","Between buyer and installer","Between two battery modules","Between distribution and transmission grid operators"]}
+  },
+  {
+    "id":"zerez-id","source":"slides/zerez.html","correct":0,
+    "de":{"topic":"ZEREZ","question":"Was erhält jedes in ZEREZ hinterlegte Zertifikat?","answers":["Eine eindeutige ZEREZ-ID","Eine neue Batterie","Einen kostenlosen Stromtarif","Eine zusätzliche Wallbox"]},
+    "en":{"topic":"ZEREZ","question":"What does each certificate stored in ZEREZ receive?","answers":["A unique ZEREZ ID","A new battery","A free electricity tariff","An additional wallbox"]}
+  }
+]

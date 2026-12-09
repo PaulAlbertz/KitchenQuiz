@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18231d">
+  <title>E3/DC KitchenQuiz</title>
+  <link rel="icon" href="assets/e3dc-logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="assets/qrcode.min.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <!-- A television quiz stage: E3/DC green, graphite and the original logo.
+       German leads; English accompanies every question and answer.
+       Four angular answer fields remain visible during the timed reveal. -->
+  <main class="stage" id="stage" aria-busy="true">
+    <header class="header">
+      <img class="logo" src="assets/e3dc-logo.svg" alt="E3/DC">
+    </header>
+    <div id="loading" class="message" role="status">Fragen werden geladen … / Loading questions …</div>
+    <section id="quiz" hidden>
+      <div class="question-area" id="question-area">
+        <div class="question-copy">
+          <div class="topic-line"><span id="topic"></span></div>
+          <h1 id="question-de"></h1>
+          <p id="question-en" class="english" lang="en"></p>
+        </div>
+        <figure id="picture" hidden>
+          <img id="question-image" src="assets/qntm.png" alt="">
+          <figcaption id="image-caption"></figcaption>
+        </figure>
+        <aside id="qr-panel" class="qr-panel" aria-label="Weitere Informationen / Further information" hidden>
+          <a id="qr-link" target="_blank" rel="noopener noreferrer">
+            <div class="qr-code" id="qr-code"></div>
+            <strong>Mehr erfahren</strong>
+            <span lang="en">Scan to learn more</span>
+          </a>
+        </aside>
+      </div>
+      <ol class="answers" id="answers" aria-label="Antwortmöglichkeiten / Answer options"></ol>
+      <footer class="footer">
+        <div class="phase-copy">
+          <strong id="phase-label">Welche Antwort ist richtig?</strong>
+          <span id="phase-en" lang="en">Which answer is correct?</span>
+        </div>
+        <div class="time" aria-label="Verbleibende Sekunden / Seconds remaining">
+          <span id="seconds">20</span><span class="unit">s</span>
+        </div>
+        <div class="timer-track" role="progressbar" aria-label="Verbleibende Zeit / Time remaining" aria-valuemin="0" aria-valuemax="20" aria-valuenow="20">
+          <div id="timer-fill"></div>
+        </div>
+      </footer>
+      <p class="announcement" id="announcement" role="status" aria-live="polite"></p>
+    </section>
+    <section id="error" class="message" role="alert" hidden>
+      <h1>Das Quiz konnte nicht geladen werden.</h1>
+      <p lang="en">The quiz could not be loaded. Check the connection and content files, then reload.</p>
+      <p id="error-detail"></p>
+      <button onclick="location.reload()">Erneut laden / Reload</button>
+    </section>
+  </main>
+</body>
+</html>

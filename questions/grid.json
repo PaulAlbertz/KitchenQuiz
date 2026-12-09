@@ -1,0 +1,54 @@
+[
+  {
+    "id":"na-protection","source":"slides/anlagenschutz.html","correct":0,
+    "de":{"topic":"Netz- und Anlagenschutz","question":"Welche Größen überwacht der NA-Schutz insbesondere?","answers":["Spannung und Frequenz","Dachfläche und Neigung","Raumtemperatur und Luftfeuchte","Strompreis und Wechselkurs"]},
+    "en":{"topic":"Grid and plant protection","question":"Which quantities does grid and plant protection primarily monitor?","answers":["Voltage and frequency","Roof area and inclination","Room temperature and humidity","Electricity price and exchange rate"]}
+  },
+  {
+    "id":"ct-secondary","source":"slides/currenttransformer.html","correct":1,
+    "de":{"topic":"Wandlermessung","question":"Welche Messströme sind auf der Sekundärseite eines Stromwandlers typisch?","answers":["63 A oder 125 A","1 A oder 5 A","230 A oder 400 A","1.000 A oder 2.000 A"]},
+    "en":{"topic":"Transformer metering","question":"Which measurement currents are typical on a current transformer's secondary side?","answers":["63 A or 125 A","1 A or 5 A","230 A or 400 A","1,000 A or 2,000 A"]}
+  },
+  {
+    "id":"eza-controller","source":"slides/eza.html","correct":2,
+    "de":{"topic":"EZA-Regler","question":"Welche Aufgabe übernimmt ein EZA-Regler zentral?","answers":["RFID-Karten drucken","Garantiedaten per E-Mail versenden","Wirk- und Blindleistung der Anlage regeln","Batteriezellen chemisch herstellen"]},
+    "en":{"topic":"Plant controller","question":"Which task does a plant controller perform centrally?","answers":["Print RFID cards","Email warranty data","Control plant active and reactive power","Chemically manufacture battery cells"]},
+    "image":"assets/eza.png","imageAlt":{"de":"EZA-Regler","en":"Plant controller"}
+  },
+  {
+    "id":"eze-eza","source":"slides/ezeeza.html","correct":3,
+    "de":{"topic":"EZE und EZA","question":"Was bilden drei PV-Wechselrichter und ein Batteriewechselrichter zusammen?","answers":["Eine EZE und vier EZA","Vier getrennte Übertragungsnetze","Vier Smart Meter Gateways","Vier EZE in einer EZA"]},
+    "en":{"topic":"Units and plants","question":"What do three PV inverters and one battery inverter form together?","answers":["One unit and four plants","Four separate transmission grids","Four Smart Meter Gateways","Four generating units in one plant"]}
+  },
+  {
+    "id":"grid-tso","source":"slides/gridoperators.html","correct":0,
+    "de":{"topic":"Netzbetreiber","question":"Wie viele Übertragungsnetzbetreiber gibt es in Deutschland?","answers":["Vier","Einen","Sechzehn","Hundert"]},
+    "en":{"topic":"Grid operators","question":"How many transmission system operators are there in Germany?","answers":["Four","One","Sixteen","One hundred"]}
+  },
+  {
+    "id":"nap-boundary","source":"slides/nap.html","correct":1,
+    "de":{"topic":"Netzanschlusspunkt","question":"Welche Grenze markiert der Netzanschlusspunkt (NAP)?","answers":["Zwischen Batterie und Kühlsystem","Zwischen öffentlichem Netz und Kundenanlage","Zwischen deutscher und englischer Anzeige","Zwischen zwei Stromtarifen"]},
+    "en":{"topic":"Grid connection point","question":"Which boundary does the grid connection point mark?","answers":["Between battery and cooling system","Between public grid and customer installation","Between German and English display","Between two electricity tariffs"]}
+  },
+  {
+    "id":"nshv-voltage","source":"slides/nshv.html","correct":2,
+    "de":{"topic":"NSHV","question":"Mit welcher Spannung arbeitet eine Niederspannungshauptverteilung typischerweise?","answers":["110 kV","380 kV","230/400 V","60 kV"]},
+    "en":{"topic":"Main LV distribution","question":"At which voltage does a main low-voltage distribution board typically operate?","answers":["110 kV","380 kV","230/400 V","60 kV"]}
+  },
+  {
+    "id":"active-power-unit","source":"slides/power.html","correct":3,
+    "de":{"topic":"Elektrische Leistung","question":"In welcher Einheit wird Wirkleistung angegeben?","answers":["kWh","kvar","kVA","kW"]},
+    "en":{"topic":"Electrical power","question":"Which unit is used for active power?","answers":["kWh","kvar","kVA","kW"]}
+  },
+  {
+    "id":"ugs-role","source":"slides/ugs.html","correct":0,
+    "de":{"topic":"Übergabestation","question":"Welche Schnittstelle bildet die Übergabestation (ÜGS)?","answers":["Öffentliches Netz zur Kundenanlage","Wallbox zum OCPP-Backend","RFID-Karte zum Benutzerkonto","Batterie zum Portal"]},
+    "en":{"topic":"Transfer station","question":"Which interface does the transfer station provide?","answers":["Public grid to customer installation","Wallbox to OCPP backend","RFID card to user account","Battery to portal"]},
+    "image":"assets/ugs.jpg","imageAlt":{"de":"Übergabestation","en":"Transfer station"}
+  },
+  {
+    "id":"eisman-purpose","source":"slides/eisman.html","correct":1,
+    "de":{"topic":"Einspeisemanagement","question":"Was ist das Ziel des Einspeisemanagements (EisMan)?","answers":["Die Batteriegarantie verlängern","Einen sicheren Netzbetrieb gewährleisten","Die PV-Fläche vergrößern","Die Raumtemperatur senken"]},
+    "en":{"topic":"Feed-in management","question":"What is the aim of feed-in management?","answers":["Extend the battery warranty","Ensure safe grid operation","Increase the PV area","Reduce room temperature"]}
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id":"installation-farm","source":"slides/installationconcept.html","correct":1,
+    "de":{"topic":"Installation und Farm","question":"Was ist eine Farm im E3/DC-Installationskonzept?","answers":["Ein einzelnes Batteriemodul","Eine Installation mit mehr als einem System","Ein beliebiger Stromvertrag","Ein Übertragungsnetz"]},
+    "en":{"topic":"Installation and farm","question":"What is a farm in the E3/DC installation concept?","answers":["A single battery module","An installation with more than one system","Any electricity contract","A transmission grid"]}
+  },
+  {
+    "id":"invitation-account","source":"slides/installationinvitation.html","correct":2,
+    "de":{"topic":"Installationsübergabe","question":"Was passiert mit dem Benutzerkonto bei einer Installationseinladung?","answers":["Es wird automatisch gelöscht","Es wird immer automatisch erstellt","Der Besitzer nutzt ein Konto oder registriert sich","Es wird mit allen Nachbarn geteilt"]},
+    "en":{"topic":"Installation handover","question":"What happens to the user account when an installation invitation is sent?","answers":["It is automatically deleted","It is always automatically created","The owner uses an account or registers","It is shared with all neighbours"]}
+  },
+  {
+    "id":"statement-documents","source":"slides/installationstatement.html","correct":3,
+    "de":{"topic":"Inbetriebnahmeerklärung","question":"Wo stehen Erklärung und Garantieurkunde nach Abschluss bereit?","answers":["Nur im Briefkasten","Nur auf einer RFID-Karte","Nur im Stromzähler","Unter „Dokumentation“ im Portal"]},
+    "en":{"topic":"Commissioning declaration","question":"Where are the declaration and warranty certificate available after completion?","answers":["Only in the letterbox","Only on an RFID card","Only in the electricity meter","Under “Documentation” in the portal"]}
+  },
+  {
+    "id":"offline-threshold","source":"slides/offlineinstallation.html","correct":0,
+    "de":{"topic":"Offline im Portal","question":"Nach welcher Zeit ohne Heartbeat gilt eine Anlage im Portal als offline?","answers":["Mindestens 15 Minuten","Nach 15 Sekunden","Nach 25 Sekunden","Nach 10 Jahren"]},
+    "en":{"topic":"Offline in the portal","question":"After how long without a heartbeat is an installation considered offline in the portal?","answers":["At least 15 minutes","After 15 seconds","After 25 seconds","After 10 years"]}
+  },
+  {
+    "id":"upgrade-prices","source":"slides/storageupgrade.html","correct":1,
+    "de":{"topic":"Storage Upgrade","question":"Wer übernimmt Beratung und Verkauf einer Speichererweiterung?","answers":["Das Portal zeigt verbindliche Preise","Der Installateur","Der Übertragungsnetzbetreiber","Der RFID-Kartenhersteller"]},
+    "en":{"topic":"Storage Upgrade","question":"Who provides advice and sells a storage expansion?","answers":["The portal displays binding prices","The installer","The transmission system operator","The RFID card manufacturer"]}
+  },
+  {
+    "id":"warranty-changes","source":"slides/warrantymanagement.html","correct":2,
+    "de":{"topic":"Garantieverwaltung","question":"Was ist bei Änderungen von Garantiedaten erforderlich?","answers":["Keine Dokumentation","Immer ein neues Hauskraftwerk","Ein nachvollziehbarer Grund","Ein neuer Netzanschluss"]},
+    "en":{"topic":"Warranty management","question":"What is required when warranty data is changed?","answers":["No documentation","Always a new home power station","A traceable reason","A new grid connection"]}
+  },
+  {
+    "id":"system-warranty","source":"slides/systemgarantie.html","correct":3,
+    "de":{"topic":"Systemgarantie","question":"Wie lange gilt die E3/DC Systemgarantie laut TKS-Inhalten?","answers":["2 Jahre","5 Jahre","25 Jahre","10 Jahre"]},
+    "en":{"topic":"System warranty","question":"How long does the E3/DC system warranty last according to the TKS content?","answers":["2 years","5 years","25 years","10 years"]},
+    "image":"assets/systemgarantie.png","imageAlt":{"de":"E3/DC Systemgarantie","en":"E3/DC system warranty"}
+  }
+]

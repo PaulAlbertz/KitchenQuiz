@@ -1,0 +1,41 @@
+[
+  {
+    "id":"em360-current","source":"slides/em360.html","correct":3,
+    "de":{"topic":"EM 360°","question":"Bis zu welchem Strom pro Phase kann der EM 360° direkt messen?","answers":["125 A","5 A","1 A","63 A"]},
+    "en":{"topic":"EM 360°","question":"Up to what current per phase can the EM 360° measure directly?","answers":["125 A","5 A","1 A","63 A"]},
+    "image":"assets/em360.png","imageAlt":{"de":"EM 360° Energy Manager","en":"EM 360° Energy Manager"}
+  },
+  {
+    "id":"farmmanager-role","source":"slides/farmmanager.html","correct":0,
+    "de":{"topic":"Farmmanager","question":"Welche Aufgabe hat der E3/DC Farmmanager?","answers":["Mehrere Hauskraftwerke koordinieren","Stromverträge automatisch kündigen","Hochspannungsleitungen betreiben","Fahrzeugbatterien herstellen"]},
+    "en":{"topic":"Farmmanager","question":"What does the E3/DC Farmmanager do?","answers":["Coordinate several home power stations","Automatically cancel energy contracts","Operate high-voltage lines","Manufacture vehicle batteries"]},
+    "image":"assets/farmmanager.png","imageAlt":{"de":"E3/DC Farmmanager","en":"E3/DC Farmmanager"}
+  },
+  {
+    "id":"btm-location","source":"slides/behindthemeter.html","correct":1,
+    "de":{"topic":"Behind-the-Meter","question":"Wo finden Behind-the-Meter-Anwendungen statt?","answers":["Nur im Übertragungsnetz","Auf der Kundenseite des Zählers","Nur an der Strombörse","Ausschließlich im Kraftwerk"]},
+    "en":{"topic":"Behind-the-Meter","question":"Where do behind-the-meter applications take place?","answers":["Only in the transmission grid","On the customer side of the meter","Only on the power exchange","Exclusively in a power plant"]}
+  },
+  {
+    "id":"ems-software","source":"slides/qntmglossary.html","correct":2,
+    "de":{"topic":"Energiemanagement","question":"Was bezeichnet EMS im qntm-Glossar?","answers":["Einen Stromzähler","Die lokale Controller-Hardware","Software zur Energiekoordination","Eine Ladesteckernorm"]},
+    "en":{"topic":"Energy management","question":"What does EMS refer to in the qntm glossary?","answers":["An electricity meter","The local controller hardware","Software for energy coordination","A charging connector standard"]}
+  },
+  {
+    "id":"qntm-btm-use","source":"slides/qntmusecases.html","correct":3,
+    "de":{"topic":"qntm-Anwendungen","question":"Welche Anwendung gehört zu Behind-the-Meter?","answers":["Regelenergie am Markt anbieten","Strom an der Börse verkaufen","Netzseitige Flexibilität handeln","Den Eigenverbrauch erhöhen"]},
+    "en":{"topic":"qntm applications","question":"Which application belongs to behind-the-meter use?","answers":["Offer balancing energy on the market","Sell electricity on the exchange","Trade grid-side flexibility","Increase self-consumption"]},
+    "image":"assets/qntm.png","imageAlt":{"de":"qntm Gewerbespeicher","en":"qntm commercial storage"}
+  },
+  {
+    "id":"smart-home-rule","source":"slides/smarthome.html","correct":0,
+    "de":{"topic":"Smart Home","question":"Worauf können Schaltregeln der E3/DC Smart-Home-Funktion reagieren?","answers":["Auf den Batterieladezustand","Auf beliebige Alexa-Befehle","Auf jede Matter-Nachricht","Auf Apple-Home-Szenen"]},
+    "en":{"topic":"Smart Home","question":"What can E3/DC Smart Home switching rules respond to?","answers":["The battery state of charge","Any Alexa command","Every Matter message","Apple Home scenes"]}
+  },
+  {
+    "id":"ai360-price","source":"slides/ai360.html","correct":1,
+    "de":{"topic":"AI 360°","question":"Was kann AI 360° mit dynamischen Stromtarifen gezielt nutzen?","answers":["Nur die teuersten Stunden","Günstige Strombezugszeiten","Eine konstante Netzfrequenz von 60 Hz","Ausschließlich Nachtstrom ohne Messwerte"]},
+    "en":{"topic":"AI 360°","question":"What can AI 360° specifically use with dynamic electricity tariffs?","answers":["Only the most expensive hours","Low-cost times for buying electricity","A constant grid frequency of 60 Hz","Only night-time power without meter data"]},
+    "image":"assets/ai360.png","imageAlt":{"de":"AI 360°","en":"AI 360°"}
+  }
+]

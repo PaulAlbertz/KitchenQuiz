@@ -1,0 +1,27 @@
+[
+  {
+    "id":"day-ahead","source":"slides/electricitymarket.html","correct":3,
+    "de":{"topic":"Strommarkt","question":"Für welchen Zeitraum wird am Day-Ahead-Markt Strom gehandelt?","answers":["Für das nächste Jahrzehnt","Nur für die vergangene Stunde","Nur für den aktuellen Moment","Für den Folgetag"]},
+    "en":{"topic":"Electricity market","question":"For which period is electricity traded on the day-ahead market?","answers":["For the next decade","Only for the previous hour","Only for the current instant","For the following day"]}
+  },
+  {
+    "id":"power-fix","source":"slides/ai360powerfix.html","correct":0,
+    "de":{"topic":"POWER FIX","question":"Was kennzeichnet den vereinbarten Bezugspreis bei POWER FIX?","answers":["Er bleibt fest","Er ändert sich jede Sekunde","Er wird nur in Bitcoin berechnet","Er hängt nur vom Batteriestand ab"]},
+    "en":{"topic":"POWER FIX","question":"What characterises the agreed purchase price with POWER FIX?","answers":["It remains fixed","It changes every second","It is calculated only in Bitcoin","It depends only on battery charge"]}
+  },
+  {
+    "id":"power-share","source":"slides/ai360powershare.html","correct":1,
+    "de":{"topic":"POWER SHARE","question":"Wie wird Solarstrom bei POWER SHARE den Partnern zugeordnet?","answers":["Nur über eine private Direktleitung","Bilanziell über das öffentliche Netz","Durch den Transport voller Batterien","Ohne Abgleich von Erzeugung und Verbrauch"]},
+    "en":{"topic":"POWER SHARE","question":"How is solar electricity allocated to partners with POWER SHARE?","answers":["Only through a private direct cable","Through accounting via the public grid","By transporting charged batteries","Without matching generation and consumption"]}
+  },
+  {
+    "id":"lumenaza-role","source":"slides/lumenaza.html","correct":2,
+    "de":{"topic":"Lumenaza","question":"Welche Rolle übernimmt Lumenaza in der beschriebenen Direktvermarktung?","answers":["Hersteller der Batteriezellen","Betreiber aller deutschen Stromnetze","Vermarktungspartner für Solarstrom","Installateur jedes Hauskraftwerks"]},
+    "en":{"topic":"Lumenaza","question":"What role does Lumenaza take in the described direct marketing service?","answers":["Battery cell manufacturer","Operator of all German electricity grids","Marketing partner for solar electricity","Installer of every home power station"]}
+  },
+  {
+    "id":"cdr-record","source":"slides/emobilityservices.html","correct":3,
+    "de":{"topic":"eMobility Services","question":"Was dokumentiert ein CDR (Charge Detail Record)?","answers":["Den Dachneigungswinkel","Die Batterieproduktion","Die Netzfrequenz der letzten Jahre","Einen abgeschlossenen Ladevorgang"]},
+    "en":{"topic":"eMobility Services","question":"What does a CDR (Charge Detail Record) document?","answers":["The roof inclination","Battery manufacturing","Grid frequency over past years","A completed charging session"]}
+  }
+]

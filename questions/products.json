@@ -1,0 +1,68 @@
+[
+  {
+    "id":"qntm-energy","source":"slides/qntm.html","correct":0,
+    "de":{"topic":"qntm","question":"Wie viel nutzbare Energie bietet ein qntm?","answers":["261 kWh","125 kWh","63 kWh","1,5 kWh"]},
+    "en":{"topic":"qntm","question":"How much usable energy does a qntm provide?","answers":["261 kWh","125 kWh","63 kWh","1.5 kWh"]},
+    "image":"assets/qntm.png","imageAlt":{"de":"qntm Gewerbespeicher","en":"qntm commercial storage"}
+  },
+  {
+    "id":"s10x-expansion","source":"slides/s10x.html","correct":1,
+    "de":{"topic":"S10 X","question":"Auf wie viel Kapazität kann das S10 X innerhalb von fünf Jahren erweitert werden?","answers":["11,2 kWh","41,2 kWh","122,3 kWh","261 kWh"]},
+    "en":{"topic":"S10 X","question":"To what capacity can the S10 X be expanded within five years?","answers":["11.2 kWh","41.2 kWh","122.3 kWh","261 kWh"]},
+    "image":"assets/s10-x.png","imageAlt":{"de":"S10 X und S10 X COMPACT","en":"S10 X and S10 X COMPACT"}
+  },
+  {
+    "id":"compact-mppt","source":"slides/s10xcompactclassic.html","correct":2,
+    "de":{"topic":"S10 X COMPACT classic","question":"Wie viele unabhängige MPPT hat das S10 X COMPACT classic?","answers":["Einen","Drei","Zwei","Vier"]},
+    "en":{"topic":"S10 X COMPACT classic","question":"How many independent MPPTs does the S10 X COMPACT classic have?","answers":["One","Three","Two","Four"]},
+    "image":"assets/s10-x-compact-classic.png","imageAlt":{"de":"S10 X COMPACT classic","en":"S10 X COMPACT classic"}
+  },
+  {
+    "id":"xflex-battery","source":"slides/s10xflex.html","correct":3,
+    "de":{"topic":"S10 Xflex","question":"Was macht die Batterieaufstellung beim S10 Xflex besonders flexibel?","answers":["Keine Kabel erforderlich","Nur Dachmontage möglich","Nur Außenmontage möglich","Räumlich getrennte Aufstellung"]},
+    "en":{"topic":"S10 Xflex","question":"What makes battery placement particularly flexible with the S10 Xflex?","answers":["No cables required","Roof installation only","Outdoor installation only","Installation in a separate location"]},
+    "image":"assets/s10-xflex.jpg","imageAlt":{"de":"S10 Xflex","en":"S10 Xflex"}
+  },
+  {
+    "id":"xplus-inverter","source":"slides/s10xplus.html","correct":0,
+    "de":{"topic":"S10 Xplus","question":"Welche Technologie nutzt der 15-kW-Wechselrichter im S10 Xplus?","answers":["Siliziumkarbid (SiC)","Wasserstoff-Brennstoffzelle","Mechanischer Schwungradspeicher","Dampfturbine"]},
+    "en":{"topic":"S10 Xplus","question":"Which technology does the S10 Xplus 15 kW inverter use?","answers":["Silicon carbide (SiC)","Hydrogen fuel cell","Mechanical flywheel storage","Steam turbine"]},
+    "image":"assets/s10-xplus.png","imageAlt":{"de":"S10 Xplus","en":"S10 Xplus"}
+  },
+  {
+    "id":"s20-farming","source":"slides/s20xpro.html","correct":1,
+    "de":{"topic":"S20 X PRO","question":"Auf wie viel Speicherkapazität kann das S20 X PRO durch Farming erweitert werden?","answers":["41,2 kWh","328 kWh","52,3 kWh","15 kWh"]},
+    "en":{"topic":"S20 X PRO","question":"To what storage capacity can the S20 X PRO be expanded through farming?","answers":["41.2 kWh","328 kWh","52.3 kWh","15 kWh"]},
+    "image":"assets/s20-x-pro.png","imageAlt":{"de":"S20 X PRO","en":"S20 X PRO"}
+  },
+  {
+    "id":"epro-batteries","source":"slides/s10epro.html","correct":2,
+    "de":{"topic":"S10 E PRO COMPACT","question":"Wie viele getrennte Batteriekreise besitzt das S10 E PRO COMPACT?","answers":["Vier","Einen","Zwei","Keinen"]},
+    "en":{"topic":"S10 E PRO COMPACT","question":"How many separate battery circuits does the S10 E PRO COMPACT have?","answers":["Four","One","Two","None"]},
+    "image":"assets/s10-e-pro.png","imageAlt":{"de":"S10 E PRO COMPACT","en":"S10 E PRO COMPACT"}
+  },
+  {
+    "id":"se-backup","source":"slides/s10se.html","correct":3,
+    "de":{"topic":"S10 SE","question":"Welche Option ermöglicht dreiphasigen Ersatzstrom beim S10 SE?","answers":["Ein RFID-Leser","Ein OCPP-Backend","Ein zusätzlicher PV-Zähler","Der Grid Switch SE"]},
+    "en":{"topic":"S10 SE","question":"Which option enables three-phase backup power with the S10 SE?","answers":["An RFID reader","An OCPP backend","An additional PV meter","The Grid Switch SE"]},
+    "image":"assets/s10-se.png","imageAlt":{"de":"S10 SE Hauskraftwerk","en":"S10 SE home power station"}
+  },
+  {
+    "id":"one-mppt","source":"slides/one.html","correct":0,
+    "de":{"topic":"one","question":"Wie viele unabhängige MPPT bietet das Hauskraftwerk one?","answers":["Drei","Einen","Zwei","Sechs"]},
+    "en":{"topic":"one","question":"How many independent MPPTs does the one home power station provide?","answers":["Three","One","Two","Six"]},
+    "image":"assets/one.png","imageAlt":{"de":"one Hauskraftwerk","en":"one home power station"}
+  },
+  {
+    "id":"efy-solar","source":"slides/efy.html","correct":1,
+    "de":{"topic":"efy","question":"Ab welcher verfügbaren PV-Leistung ermöglicht efy solares Laden?","answers":["22 kW","1,38 kW","11 kW","7,5 kW"]},
+    "en":{"topic":"efy","question":"From what available PV power can efy charge using solar energy?","answers":["22 kW","1.38 kW","11 kW","7.5 kW"]},
+    "image":"assets/efy.png","imageAlt":{"de":"efy Wallbox","en":"efy wallbox"}
+  },
+  {
+    "id":"ats-switch","source":"slides/ats.html","correct":2,
+    "de":{"topic":"ATS Backup System","question":"Wie schnell schaltet die ATS-Box bei Netzausfall um?","answers":["In 5 Sekunden","In 25 Sekunden","In weniger als 20 ms","In 15 Minuten"]},
+    "en":{"topic":"ATS Backup System","question":"How quickly does the ATS box switch over during a grid outage?","answers":["In 5 seconds","In 25 seconds","In less than 20 ms","In 15 minutes"]},
+    "image":"assets/ats.png","imageAlt":{"de":"ATS Backup System","en":"ATS Backup System"}
+  }
+]

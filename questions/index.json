@@ -1,0 +1,11 @@
+{
+  "files": [
+    "products.json",
+    "energy-management.json",
+    "communication.json",
+    "energy-market.json",
+    "grid.json",
+    "compliance.json",
+    "portal.json"
+  ]
+}

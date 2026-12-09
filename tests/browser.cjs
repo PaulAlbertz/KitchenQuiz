@@ -32,24 +32,24 @@ async function main() {
     await page.goto(base);
     await page.locator("#quiz").waitFor({ state: "visible" });
     assert.equal(await page.locator(".answer").count(), 4);
-    assert.equal(await page.locator("#seconds").textContent(), "25");
+    assert.equal(await page.locator("#seconds").textContent(), "20");
     assert.equal(await page.locator("#qr-panel").isVisible(), false);
     assert.equal(await page.locator("#position").count(), 0);
     if (screenshotDir) {
       await fs.mkdir(screenshotDir, { recursive: true });
       await page.screenshot({ path: path.join(screenshotDir, "quiz-question.png"), animations: "disabled" });
     }
-    await page.clock.runFor(24900);
+    await page.clock.runFor(19900);
     assert.equal(await page.locator("#quiz").evaluate(el => el.classList.contains("revealed")), false);
     assert.equal(await page.locator("#qr-panel").isVisible(), false);
     await page.clock.runFor(150);
     assert.equal(await page.locator(".correct").count(), 1);
-    assert.equal(await page.locator("#seconds").textContent(), "5");
+    assert.equal(await page.locator("#seconds").textContent(), "10");
     assert.equal(await page.locator("#qr-panel").isVisible(), true);
     assert.equal(await page.locator("#qr-link").getAttribute("href"), links[questions[0].source]);
     await decode(page.locator("#qr-code"), links[questions[0].source]);
     if (screenshotDir) await page.screenshot({ path: path.join(screenshotDir, "quiz-reveal.png"), animations: "disabled" });
-    await page.clock.runFor(4850);
+    await page.clock.runFor(9850);
     assert.equal(await page.locator("#qr-panel").isVisible(), true);
     await page.clock.runFor(150);
     assert.equal(await page.locator("#qr-panel").isVisible(), false);
@@ -64,7 +64,7 @@ async function main() {
     await page.clock.runFor(60000);
     assert.equal(await page.locator("#seconds").textContent(), pausedSeconds);
     await page.keyboard.press("Space");
-    await page.clock.runFor(25050);
+    await page.clock.runFor(20050);
     assert.equal(await page.locator("#qr-panel").isVisible(), true);
 
     for (const viewport of [{ width: 1920, height: 1080 }, { width: 1280, height: 720 }, { width: 3840, height: 2160 }, { width: 390, height: 844 }]) {
@@ -128,7 +128,7 @@ async function main() {
     await noQR.clock.pauseAt(new Date());
     await noQR.goto(base);
     await noQR.locator("#quiz").waitFor({ state: "visible" });
-    await noQR.clock.runFor(25050);
+    await noQR.clock.runFor(20050);
     assert.equal(await noQR.locator(".correct").count(), 1);
     assert.equal(await noQR.locator("#qr-panel").isVisible(), false);
     await noQR.close();
@@ -140,7 +140,7 @@ async function main() {
     assert.match(await invalid.locator("#error-detail").textContent(), /questionSeconds/);
     assert.equal(await invalid.locator("#quiz").isVisible(), false);
     await invalid.close();
-    console.log("25/5 timing, reveal-only QR lifecycle, pause, absent QR, no question counter and explicit startup errors verified.");
+    console.log("20/10 timing, reveal-only QR lifecycle, pause, absent QR, no question counter and explicit startup errors verified.");
   } finally {
     await browser.close();
   }

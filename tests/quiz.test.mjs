@@ -21,14 +21,14 @@ test("all bilingual topic files are indexed, valid and have real local images", 
   }
 });
 
-test("question is shown for exactly 25 seconds, answer for exactly 5 seconds", () => {
+test("question is shown for exactly 20 seconds, answer for exactly 10 seconds", () => {
   const clock = new QuizClock(config);
   clock.start(100);
-  assert.equal(clock.tick(100).remaining, 25);
-  assert.equal(clock.tick(25099).phase, "question");
-  assert.deepEqual(clock.tick(25100), { phase: "answer", changed: true, remaining: 5, duration: 5 });
+  assert.equal(clock.tick(100).remaining, 20);
+  assert.equal(clock.tick(20099).phase, "question");
+  assert.deepEqual(clock.tick(20100), { phase: "answer", changed: true, remaining: 10, duration: 10 });
   assert.equal(clock.tick(30099).phase, "answer");
-  assert.deepEqual(clock.tick(30100), { phase: "question", changed: true, remaining: 25, duration: 25 });
+  assert.deepEqual(clock.tick(30100), { phase: "question", changed: true, remaining: 20, duration: 20 });
 });
 
 test("custom durations and delayed frames preserve the complete answer reveal", () => {
@@ -45,16 +45,16 @@ test("pausing is idempotent and preserves remaining time in both phases", () => 
   clock.start(0);
   clock.pause(10000);
   clock.pause(15000);
-  assert.equal(clock.tick(100000).remaining, 15);
+  assert.equal(clock.tick(100000).remaining, 10);
   clock.resume(100000);
   clock.resume(110000);
-  assert.equal(clock.tick(114999).phase, "question");
-  assert.equal(clock.tick(115000).phase, "answer");
-  clock.pause(116000);
-  assert.equal(clock.tick(200000).remaining, 4);
+  assert.equal(clock.tick(109999).phase, "question");
+  assert.equal(clock.tick(110000).phase, "answer");
+  clock.pause(111000);
+  assert.equal(clock.tick(200000).remaining, 9);
   clock.resume(200000);
-  assert.equal(clock.tick(203999).phase, "answer");
-  assert.equal(clock.tick(204000).phase, "question");
+  assert.equal(clock.tick(208999).phase, "answer");
+  assert.equal(clock.tick(209000).phase, "question");
 });
 
 test("original QR links are valid HTTPS URLs, associated by source, and optional", async () => {

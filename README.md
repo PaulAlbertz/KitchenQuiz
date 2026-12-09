@@ -4,7 +4,7 @@ Statische TV-Anwendung: https://paulalbertz.github.io/KitchenQuiz/
 
 Das Quiz läuft automatisch und endlos. Jede Frage und alle vier Antworten
 stehen gleichzeitig auf Deutsch (groß) und Englisch (darunter) auf dem Bildschirm.
-Nach 25 Sekunden wird die richtige Antwort für 5 Sekunden grün hervorgehoben.
+Nach 20 Sekunden wird die richtige Antwort für 10 Sekunden grün hervorgehoben.
 Danach folgt die nächste Frage. Fragen und Antwortpositionen werden standardmäßig
 bei jedem Durchlauf gemischt.
 
@@ -64,7 +64,7 @@ Reihenfolge stehen. Jede Frage benötigt eine eindeutige ID, eine Quellenangabe,
 beide Übersetzungen und genau vier unterschiedliche Antwortmöglichkeiten.
 Bilder sind optional: `image` und `imageAlt` gemeinsam weglassen.
 Eigene PNG/JPG/WebP-Bilder in `assets/` ablegen; Dateinamen ohne Leerzeichen verwenden.
-Texte kurz halten, damit sie aus der Entfernung innerhalb von 25 Sekunden lesbar sind.
+Texte kurz halten, damit sie aus der Entfernung innerhalb von 20 Sekunden lesbar sind.
 Produktnamen immer **qntm**, **edsn**, **efy** und **EM 360°** schreiben.
 
 ## Quellen und Pflege

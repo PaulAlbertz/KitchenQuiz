@@ -1,5 +1,5 @@
 {
-  "questionSeconds": 25,
-  "answerSeconds": 5,
+  "questionSeconds": 20,
+  "answerSeconds": 10,
   "shuffle": true
 }

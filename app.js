@@ -171,6 +171,7 @@ async function start() {
   clock = new QuizClock(config);
   queue = config.shuffle ? shuffled(questions) : [...questions];
   showQuestion();
+  $("seconds").textContent = config.questionSeconds;
   $("loading").hidden = true;
   quiz.hidden = false;
   $("stage").setAttribute("aria-busy", "false");

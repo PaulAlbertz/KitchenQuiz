@@ -1,41 +1,58 @@
 [
   {
-    "id":"em360-current","source":"slides/em360.html","correct":3,
-    "de":{"topic":"EM 360°","question":"Bis zu welchem Strom pro Phase kann der EM 360° direkt messen?","answers":["125 A","5 A","1 A","63 A"]},
-    "en":{"topic":"EM 360°","question":"Up to what current per phase can the EM 360° measure directly?","answers":["125 A","5 A","1 A","63 A"]},
+    "id":"em360-current","source":"slides/em360.html","correct":3,"difficulty":"medium",
+    "de":{"topic":"EM 360°","question":"Bis zu welchem Strom pro Phase kann der EM 360° direkt messen?","answers":["32 A","16 A","125 A","63 A"]},
+    "en":{"topic":"EM 360°","question":"Up to what current per phase can the EM 360° measure directly?","answers":["32 A","16 A","125 A","63 A"]},
     "image":"assets/em360.png","imageAlt":{"de":"EM 360° Energy Manager","en":"EM 360° Energy Manager"}
   },
   {
-    "id":"farmmanager-role","source":"slides/farmmanager.html","correct":0,
-    "de":{"topic":"Farmmanager","question":"Welche Aufgabe hat der E3/DC Farmmanager?","answers":["Mehrere Hauskraftwerke koordinieren","Stromverträge automatisch kündigen","Hochspannungsleitungen betreiben","Fahrzeugbatterien herstellen"]},
-    "en":{"topic":"Farmmanager","question":"What does the E3/DC Farmmanager do?","answers":["Coordinate several home power stations","Automatically cancel energy contracts","Operate high-voltage lines","Manufacture vehicle batteries"]},
+    "id":"farmmanager-role","source":"slides/farmmanager.html","correct":0,"difficulty":"medium",
+    "de":{"topic":"Farmmanager","question":"Welche Aufgabe hat der E3/DC Farmmanager?","answers":["Mehrere Hauskraftwerke koordinieren","Wallboxen per OCPP abrechnen","Als Smart Meter Gateway dienen","Den NA-Schutz am NAP auslösen"]},
+    "en":{"topic":"Farmmanager","question":"What does the E3/DC Farmmanager do?","answers":["Coordinate several home power stations","Bill wallboxes via OCPP","Act as a Smart Meter Gateway","Trigger NA protection at the NAP"]},
     "image":"assets/farmmanager.png","imageAlt":{"de":"E3/DC Farmmanager","en":"E3/DC Farmmanager"}
   },
   {
-    "id":"btm-location","source":"slides/behindthemeter.html","correct":1,
-    "de":{"topic":"Behind-the-Meter","question":"Wo finden Behind-the-Meter-Anwendungen statt?","answers":["Nur im Übertragungsnetz","Auf der Kundenseite des Zählers","Nur an der Strombörse","Ausschließlich im Kraftwerk"]},
-    "en":{"topic":"Behind-the-Meter","question":"Where do behind-the-meter applications take place?","answers":["Only in the transmission grid","On the customer side of the meter","Only on the power exchange","Exclusively in a power plant"]}
+    "id":"btm-location","source":"slides/behindthemeter.html","correct":1,"difficulty":"medium",
+    "de":{"topic":"Behind-the-Meter","question":"Wo finden Behind-the-Meter-Anwendungen statt?","answers":["Auf der Netzseite des Zählers","Auf der Kundenseite des Zählers","Im Übertragungsnetz des ÜNB","Am Day-Ahead-Markt"]},
+    "en":{"topic":"Behind-the-Meter","question":"Where do behind-the-meter applications take place?","answers":["On the grid side of the meter","On the customer side of the meter","In the TSO transmission grid","On the day-ahead market"]}
   },
   {
-    "id":"ems-software","source":"slides/qntmglossary.html","correct":2,
-    "de":{"topic":"Energiemanagement","question":"Was bezeichnet EMS im qntm-Glossar?","answers":["Einen Stromzähler","Die lokale Controller-Hardware","Software zur Energiekoordination","Eine Ladesteckernorm"]},
-    "en":{"topic":"Energy management","question":"What does EMS refer to in the qntm glossary?","answers":["An electricity meter","The local controller hardware","Software for energy coordination","A charging connector standard"]}
+    "id":"ems-software","source":"slides/qntmglossary.html","correct":2,"difficulty":"medium",
+    "de":{"topic":"Energiemanagement","question":"Was bezeichnet EMS im qntm-Glossar?","answers":["Ein virtuelles Kraftwerk","Die lokale Controller-Hardware","Software zur Energiekoordination","Ein Bündler von Anlagen am Markt"]},
+    "en":{"topic":"Energy management","question":"What does EMS refer to in the qntm glossary?","answers":["A virtual power plant","The local controller hardware","Software coordinating energy","A market pooler of assets"]}
   },
   {
-    "id":"qntm-btm-use","source":"slides/qntmusecases.html","correct":3,
-    "de":{"topic":"qntm-Anwendungen","question":"Welche Anwendung gehört zu Behind-the-Meter?","answers":["Regelenergie am Markt anbieten","Strom an der Börse verkaufen","Netzseitige Flexibilität handeln","Den Eigenverbrauch erhöhen"]},
-    "en":{"topic":"qntm applications","question":"Which application belongs to behind-the-meter use?","answers":["Offer balancing energy on the market","Sell electricity on the exchange","Trade grid-side flexibility","Increase self-consumption"]},
+    "id":"qntm-btm-use","source":"slides/qntmusecases.html","correct":3,"difficulty":"medium",
+    "de":{"topic":"qntm-Anwendungen","question":"Welche Anwendung gehört zu Behind-the-Meter?","answers":["Arbitrage am Strommarkt","Netzdienstleistungen anbieten","Flexibilität für das Netz","Lastspitzen begrenzen"]},
+    "en":{"topic":"qntm applications","question":"Which application belongs to behind-the-meter use?","answers":["Arbitrage on the power market","Providing grid services","Flexibility for the grid","Reducing peak demand"]},
     "image":"assets/qntm.png","imageAlt":{"de":"qntm Gewerbespeicher","en":"qntm commercial storage"}
   },
   {
-    "id":"smart-home-rule","source":"slides/smarthome.html","correct":0,
-    "de":{"topic":"Smart Home","question":"Worauf können Schaltregeln der E3/DC Smart-Home-Funktion reagieren?","answers":["Auf den Batterieladezustand","Auf beliebige Alexa-Befehle","Auf jede Matter-Nachricht","Auf Apple-Home-Szenen"]},
-    "en":{"topic":"Smart Home","question":"What can E3/DC Smart Home switching rules respond to?","answers":["The battery state of charge","Any Alexa command","Every Matter message","Apple Home scenes"]}
+    "id":"smart-home-rule","source":"slides/smarthome.html","correct":0,"difficulty":"medium",
+    "de":{"topic":"Smart Home","question":"Worauf können Schaltregeln der E3/DC Smart-Home-Funktion reagieren?","answers":["Auf den Batterieladezustand","Auf Matter-Szenen","Auf Alexa-Routinen","Auf Google-Home-Befehle"]},
+    "en":{"topic":"Smart Home","question":"What can E3/DC Smart Home switching rules respond to?","answers":["Battery state of charge","Matter scenes","Alexa routines","Google Home commands"]}
   },
   {
-    "id":"ai360-price","source":"slides/ai360.html","correct":1,
-    "de":{"topic":"AI 360°","question":"Was kann AI 360° mit dynamischen Stromtarifen gezielt nutzen?","answers":["Nur die teuersten Stunden","Günstige Strombezugszeiten","Eine konstante Netzfrequenz von 60 Hz","Ausschließlich Nachtstrom ohne Messwerte"]},
-    "en":{"topic":"AI 360°","question":"What can AI 360° specifically use with dynamic electricity tariffs?","answers":["Only the most expensive hours","Low-cost times for buying electricity","A constant grid frequency of 60 Hz","Only night-time power without meter data"]},
+    "id":"ai360-price","source":"slides/ai360.html","correct":1,"difficulty":"medium",
+    "de":{"topic":"AI 360°","question":"Was kann AI 360° mit dynamischen Stromtarifen gezielt nutzen?","answers":["Eine feste Einspeisevergütung","Besonders günstige Bezugszeiten","Die Blindleistung des Wechselrichters","Den Regelenergiemarkt"]},
+    "en":{"topic":"AI 360°","question":"What can AI 360° specifically use with dynamic electricity tariffs?","answers":["A fixed feed-in tariff","Particularly low-price periods","The inverter's reactive power","The balancing energy market"]},
     "image":"assets/ai360.png","imageAlt":{"de":"AI 360°","en":"AI 360°"}
+  },
+  {
+    "id":"farmmanager-ip","source":"slides/farmmanager.html","correct":2,"difficulty":"hard",
+    "de":{"topic":"Farmmanager","question":"Welche Schutzart hat der E3/DC Farmmanager?","answers":["IP55","IP65","IP20","IP44"]},
+    "en":{"topic":"Farmmanager","question":"What protection rating does the E3/DC Farmmanager have?","answers":["IP55","IP65","IP20","IP44"]},
+    "image":"assets/farmmanager.png","imageAlt":{"de":"E3/DC Farmmanager","en":"E3/DC Farmmanager"}
+  },
+  {
+    "id":"em360-width","source":"slides/em360.html","correct":3,"difficulty":"hard",
+    "de":{"topic":"EM 360°","question":"Wie viele Teilungseinheiten belegt der EM 360° auf der DIN-Schiene?","answers":["2 TE","6 TE","8 TE","4 TE"]},
+    "en":{"topic":"EM 360°","question":"How many modular units does the EM 360° occupy on the DIN rail?","answers":["2 TE","6 TE","8 TE","4 TE"]},
+    "image":"assets/em360.png","imageAlt":{"de":"EM 360° Energy Manager","en":"EM 360° Energy Manager"}
+  },
+  {
+    "id":"easy-smarthome-alexa","source":"slides/smarthome.html","correct":2,"difficulty":"easy",
+    "de":{"topic":"Smart Home","question":"Kann man die E3/DC Smart-Home-Funktion per Alexa herumkommandieren?","answers":["Ja, aber nur ganz höflich","Ja, aber nur nach 22 Uhr","Nein, Alexa wird nicht unterstützt","Nur mit Zauberspruch"]},
+    "en":{"topic":"Smart Home","question":"Can you boss the E3/DC Smart Home feature around with Alexa?","answers":["Yes, but only very politely","Yes, but only after 10 pm","No, Alexa is not supported","Only with a magic spell"]}
   }
 ]

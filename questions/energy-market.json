@@ -1,27 +1,32 @@
 [
   {
-    "id":"day-ahead","source":"slides/electricitymarket.html","correct":3,
-    "de":{"topic":"Strommarkt","question":"Für welchen Zeitraum wird am Day-Ahead-Markt Strom gehandelt?","answers":["Für das nächste Jahrzehnt","Nur für die vergangene Stunde","Nur für den aktuellen Moment","Für den Folgetag"]},
-    "en":{"topic":"Electricity market","question":"For which period is electricity traded on the day-ahead market?","answers":["For the next decade","Only for the previous hour","Only for the current instant","For the following day"]}
+    "id":"day-ahead","source":"slides/electricitymarket.html","correct":3,"difficulty":"medium",
+    "de":{"topic":"Strommarkt","question":"Für welchen Zeitraum wird am Day-Ahead-Markt Strom gehandelt?","answers":["Für die laufende Viertelstunde","Für den nächsten Monat","Kurz vor der Lieferung","Für den Folgetag"]},
+    "en":{"topic":"Electricity market","question":"For which period is electricity traded on the day-ahead market?","answers":["For the current quarter hour","For the next month","Shortly before delivery","For the following day"]}
   },
   {
-    "id":"power-fix","source":"slides/ai360powerfix.html","correct":0,
-    "de":{"topic":"POWER FIX","question":"Was kennzeichnet den vereinbarten Bezugspreis bei POWER FIX?","answers":["Er bleibt fest","Er ändert sich jede Sekunde","Er wird nur in Bitcoin berechnet","Er hängt nur vom Batteriestand ab"]},
-    "en":{"topic":"POWER FIX","question":"What characterises the agreed purchase price with POWER FIX?","answers":["It remains fixed","It changes every second","It is calculated only in Bitcoin","It depends only on battery charge"]}
+    "id":"power-fix","source":"slides/ai360powerfix.html","correct":0,"difficulty":"medium",
+    "de":{"topic":"POWER FIX","question":"Was kennzeichnet den vereinbarten Bezugspreis bei POWER FIX?","answers":["Er bleibt fest","Er folgt dem Day-Ahead-Preis","Er wird stündlich angepasst","Er hängt vom Ladezustand ab"]},
+    "en":{"topic":"POWER FIX","question":"What characterises the agreed purchase price with POWER FIX?","answers":["It stays fixed","It follows the day-ahead price","It is adjusted hourly","It depends on state of charge"]}
   },
   {
-    "id":"power-share","source":"slides/ai360powershare.html","correct":1,
-    "de":{"topic":"POWER SHARE","question":"Wie wird Solarstrom bei POWER SHARE den Partnern zugeordnet?","answers":["Nur über eine private Direktleitung","Bilanziell über das öffentliche Netz","Durch den Transport voller Batterien","Ohne Abgleich von Erzeugung und Verbrauch"]},
-    "en":{"topic":"POWER SHARE","question":"How is solar electricity allocated to partners with POWER SHARE?","answers":["Only through a private direct cable","Through accounting via the public grid","By transporting charged batteries","Without matching generation and consumption"]}
+    "id":"power-share","source":"slides/ai360powershare.html","correct":1,"difficulty":"medium",
+    "de":{"topic":"POWER SHARE","question":"Wie wird Solarstrom bei POWER SHARE den Partnern zugeordnet?","answers":["Über eine Direktleitung zum Partner","Bilanziell über das öffentliche Netz","Über einen gemeinsamen Speicher","Über monatliche Pauschalen"]},
+    "en":{"topic":"POWER SHARE","question":"How is solar electricity allocated to partners with POWER SHARE?","answers":["Via a direct cable to the partner","Through accounting via the public grid","Via a shared battery","Via monthly flat rates"]}
   },
   {
-    "id":"lumenaza-role","source":"slides/lumenaza.html","correct":2,
-    "de":{"topic":"Lumenaza","question":"Welche Rolle übernimmt Lumenaza in der beschriebenen Direktvermarktung?","answers":["Hersteller der Batteriezellen","Betreiber aller deutschen Stromnetze","Vermarktungspartner für Solarstrom","Installateur jedes Hauskraftwerks"]},
-    "en":{"topic":"Lumenaza","question":"What role does Lumenaza take in the described direct marketing service?","answers":["Battery cell manufacturer","Operator of all German electricity grids","Marketing partner for solar electricity","Installer of every home power station"]}
+    "id":"lumenaza-role","source":"slides/lumenaza.html","correct":2,"difficulty":"medium",
+    "de":{"topic":"Lumenaza","question":"Welche Rolle übernimmt Lumenaza in der beschriebenen Direktvermarktung?","answers":["Messstellenbetreiber","Dynamischer Stromlieferant","Vermarktungspartner für Solarstrom","Verteilnetzbetreiber"]},
+    "en":{"topic":"Lumenaza","question":"What role does Lumenaza take in the described direct marketing service?","answers":["Metering point operator","Dynamic electricity supplier","Marketing partner for solar power","Distribution system operator"]}
   },
   {
-    "id":"cdr-record","source":"slides/emobilityservices.html","correct":3,
-    "de":{"topic":"eMobility Services","question":"Was dokumentiert ein CDR (Charge Detail Record)?","answers":["Den Dachneigungswinkel","Die Batterieproduktion","Die Netzfrequenz der letzten Jahre","Einen abgeschlossenen Ladevorgang"]},
-    "en":{"topic":"eMobility Services","question":"What does a CDR (Charge Detail Record) document?","answers":["The roof inclination","Battery manufacturing","Grid frequency over past years","A completed charging session"]}
+    "id":"cdr-record","source":"slides/emobilityservices.html","correct":3,"difficulty":"medium",
+    "de":{"topic":"eMobility Services","question":"Was dokumentiert ein CDR (Charge Detail Record)?","answers":["Eine RFID-Kartenzuordnung","Einen Tarifwechsel","Eine laufende Ladesitzung","Einen abgeschlossenen Ladevorgang"]},
+    "en":{"topic":"eMobility Services","question":"What does a CDR (Charge Detail Record) document?","answers":["An RFID card assignment","A tariff change","An ongoing charging session","A completed charging session"]}
+  },
+  {
+    "id":"easy-powershare-partners","source":"slides/ai360powershare.html","correct":2,"difficulty":"easy",
+    "de":{"topic":"POWER SHARE","question":"Mit wem kann man bei POWER SHARE Solarstrom teilen?","answers":["Nur mit dem Stromzähler","Nur mit dem Mond","Familie, Freunde oder Nachbarn","Ausschließlich mit Gartenzwergen"]},
+    "en":{"topic":"POWER SHARE","question":"Who can you share solar power with via POWER SHARE?","answers":["Only with the electricity meter","Only with the moon","Family, friends or neighbors","Exclusively with garden gnomes"]}
   }
 ]

@@ -1,57 +1,72 @@
 [
   {
-    "id":"enwg49","source":"slides/49enwg.html","correct":2,
-    "de":{"topic":"§ 49 EnWG","question":"Was fordert § 49 EnWG für Energieanlagen?","answers":["Immer kostenlose Netznutzung","Ausschließlich Inselbetrieb","Sichere Errichtung und sicheren Betrieb","Eine Mindestgröße von 1 MW"]},
-    "en":{"topic":"Section 49 EnWG","question":"What does Section 49 EnWG require for energy installations?","answers":["Always free grid use","Exclusively island operation","Safe construction and operation","A minimum size of 1 MW"]}
+    "id":"enwg49","source":"slides/49enwg.html","correct":2,"difficulty":"medium",
+    "de":{"topic":"§ 49 EnWG","question":"Was fordert § 49 EnWG für Energieanlagen?","answers":["Die Registrierung in ZEREZ","Die Vergütung eingespeisten Stroms","Sichere Errichtung und sicheren Betrieb","Die Abrechnung von Netzentgelten"]},
+    "en":{"topic":"Section 49 EnWG","question":"What does Section 49 EnWG require for energy installations?","answers":["Registration in ZEREZ","Payment for exported power","Safe construction and operation","Billing of grid fees"]}
   },
   {
-    "id":"laws-chain","source":"slides/laws.html","correct":3,
-    "de":{"topic":"Netzanschluss","question":"Was bildet beim Netzanschluss eine zusammenhängende Nachweiskette?","answers":["Nur Logo und Seriennummer","Nur Preis und Lieferzeit","Nur Farbe und Stellfläche","Gesetze, Regeln, Zertifikate und Nachweise"]},
-    "en":{"topic":"Grid connection","question":"What forms a connected compliance chain for grid connection?","answers":["Only logo and serial number","Only price and delivery time","Only colour and footprint","Laws, rules, certificates and evidence"]}
+    "id":"laws-chain","source":"slides/laws.html","correct":3,"difficulty":"medium",
+    "de":{"topic":"Netzanschluss","question":"Was steht am Ende der Compliance-Kette beim Netzanschluss?","answers":["GAPP","EAAV","NELEV","Die Netzanschlussfreigabe"]},
+    "en":{"topic":"Grid connection","question":"What is at the end of the grid connection compliance chain?","answers":["GAPP","EAAV","NELEV","Grid connection approval"]}
   },
   {
-    "id":"nelev-proof","source":"slides/nelev.html","correct":0,
-    "de":{"topic":"NELEV","question":"Was regelt die NELEV im Netzanschlussprozess?","answers":["Den Nachweis technischer Konformität","Die Farbe von Zählerschränken","Den Verkaufspreis jeder Batterie","Die Vergabe von RFID-Karten"]},
-    "en":{"topic":"NELEV","question":"What does NELEV regulate in the grid connection process?","answers":["Evidence of technical conformity","The colour of meter cabinets","The selling price of every battery","The allocation of RFID cards"]}
+    "id":"nelev-proof","source":"slides/nelev.html","correct":0,"difficulty":"medium",
+    "de":{"topic":"NELEV","question":"Was regelt die NELEV im Netzanschlussprozess?","answers":["Den Nachweis technischer Konformität","Technische Regeln je Spannungsebene","Netzbetreiber-Anschlussbedingungen","Die gesetzliche Sicherheitspflicht"]},
+    "en":{"topic":"NELEV","question":"What does NELEV regulate in the grid connection process?","answers":["How technical compliance is proven","Technical rules per voltage level","Grid operator connection conditions","The legal safety obligation"]}
   },
   {
-    "id":"eaav-config","source":"slides/eaav.html","correct":1,
-    "de":{"topic":"Konfigurationsnachweis","question":"Was muss zusätzlich zum Zertifikat für den tatsächlichen Betrieb nachgewiesen werden?","answers":["Die Farbe des Gehäuses","Die Verwendung zertifizierter Parameter","Die Bildschirmgröße des Portals","Der private Stromverbrauch des Installateurs"]},
-    "en":{"topic":"Configuration evidence","question":"What must be demonstrated for actual operation in addition to the certificate?","answers":["The enclosure colour","The use of certified parameters","The portal's screen size","The installer's private electricity consumption"]}
+    "id":"eaav-config","source":"slides/eaav.html","correct":1,"difficulty":"medium",
+    "de":{"topic":"Konfigurationsnachweis","question":"Was weist die EAAV über das Zertifikat hinaus nach?","answers":["Normkonformer Betrieb ist möglich","Ist-Konfiguration entspricht dem Zertifikat","Der Netzanschluss ist freigegeben","Das Zertifikat ist in ZEREZ hinterlegt"]},
+    "en":{"topic":"Configuration evidence","question":"What does EAAV prove beyond the certificate?","answers":["Compliant operation is possible","Actual configuration matches certificate","The grid connection is approved","The certificate is listed in ZEREZ"]}
   },
   {
-    "id":"gapp-purpose","source":"slides/GAPP.html","correct":2,
-    "de":{"topic":"GAPP","question":"Welche Lücke schließt der GAPP-Nachweis?","answers":["Zwischen Netzpreis und Verkaufspreis","Zwischen zwei Batteriezellen","Zwischen Zertifizierung und Feldkonfiguration","Zwischen zwei Dachflächen"]},
-    "en":{"topic":"GAPP","question":"Which gap does GAPP evidence close?","answers":["Between grid price and selling price","Between two battery cells","Between certification and field configuration","Between two roof areas"]}
+    "id":"gapp-purpose","source":"slides/GAPP.html","correct":2,"difficulty":"medium",
+    "de":{"topic":"GAPP","question":"Welche Lücke schließt der GAPP-Nachweis?","answers":["Zwischen Gesetz und technischer Regel","Zwischen TAR und TAB","Zwischen Zertifizierung und Feldkonfiguration","Zwischen VNB und ÜNB"]},
+    "en":{"topic":"GAPP","question":"Which gap does GAPP evidence close?","answers":["Between law and technical rule","Between TAR and TAB","Between certification and field configuration","Between DSO and TSO"]}
   },
   {
-    "id":"tab-publisher","source":"slides/tabtar.html","correct":3,
-    "de":{"topic":"TAR und TAB","question":"Wer veröffentlicht die Technischen Anschlussbedingungen (TAB)?","answers":["Jeder Endkunde","Der Wallbox-Nutzer","Ausschließlich der Batteriehersteller","Der jeweilige Netzbetreiber"]},
-    "en":{"topic":"Connection rules","question":"Who publishes the technical connection conditions (TAB)?","answers":["Every end customer","The wallbox user","Only the battery manufacturer","The respective grid operator"]}
+    "id":"tab-publisher","source":"slides/tabtar.html","correct":3,"difficulty":"medium",
+    "de":{"topic":"TAR und TAB","question":"Wer veröffentlicht die Technischen Anschlussbedingungen (TAB)?","answers":["Das VDE FNN","Das BSI","Der Messstellenbetreiber","Der jeweilige Netzbetreiber"]},
+    "en":{"topic":"Connection rules","question":"Who publishes the technical connection conditions (TAB)?","answers":["VDE FNN","The BSI","The metering point operator","The responsible grid operator"]}
   },
   {
-    "id":"vde4105","source":"slides/vde4105.html","correct":0,
+    "id":"vde4105","source":"slides/vde4105.html","correct":0,"difficulty":"medium",
     "de":{"topic":"VDE-AR-N 4105","question":"Für welche Spannungsebene gilt die VDE-AR-N 4105?","answers":["Niederspannung","Mittelspannung","Hochspannung","Höchstspannung"]},
     "en":{"topic":"VDE-AR-N 4105","question":"Which voltage level does VDE-AR-N 4105 cover?","answers":["Low voltage","Medium voltage","High voltage","Extra-high voltage"]}
   },
   {
-    "id":"vde4110","source":"slides/vde4110.html","correct":1,
-    "de":{"topic":"VDE-AR-N 4110","question":"Welche Anschlussregel ist für die Mittelspannung maßgeblich?","answers":["VDE-AR-N 4105","VDE-AR-N 4110","VDE-AR-N 4120","OCPP 1.6J"]},
-    "en":{"topic":"VDE-AR-N 4110","question":"Which connection rule applies to medium voltage?","answers":["VDE-AR-N 4105","VDE-AR-N 4110","VDE-AR-N 4120","OCPP 1.6J"]}
+    "id":"vde4110","source":"slides/vde4110.html","correct":1,"difficulty":"medium",
+    "de":{"topic":"VDE-AR-N 4110","question":"Welche Anschlussregel ist für die Mittelspannung maßgeblich?","answers":["VDE-AR-N 4105","VDE-AR-N 4110","VDE-AR-N 4120","VDE-AR-N 4141"]},
+    "en":{"topic":"VDE-AR-N 4110","question":"Which connection rule applies to medium voltage?","answers":["VDE-AR-N 4105","VDE-AR-N 4110","VDE-AR-N 4120","VDE-AR-N 4141"]}
   },
   {
-    "id":"vde4120","source":"slides/vde4120.html","correct":2,
-    "de":{"topic":"VDE-AR-N 4120","question":"Für welches Netz gilt die VDE-AR-N 4120 typischerweise?","answers":["Das 230-V-Hausnetz","Das USB-Netz","Das 110-kV-Netz","Das CAN-Netz"]},
-    "en":{"topic":"VDE-AR-N 4120","question":"To which grid does VDE-AR-N 4120 typically apply?","answers":["The 230 V household grid","The USB network","The 110 kV grid","The CAN network"]}
+    "id":"vde4120","source":"slides/vde4120.html","correct":2,"difficulty":"medium",
+    "de":{"topic":"VDE-AR-N 4120","question":"Für welches Netz gilt die VDE-AR-N 4120 typischerweise?","answers":["Das 230/400-V-Netz","Das 20-kV-Netz","Das 110-kV-Netz","Das 380-kV-Netz"]},
+    "en":{"topic":"VDE-AR-N 4120","question":"To which grid does VDE-AR-N 4120 typically apply?","answers":["The 230/400 V grid","The 20 kV grid","The 110 kV grid","The 380 kV grid"]}
   },
   {
-    "id":"vde4141","source":"slides/vde4141.html","correct":3,
-    "de":{"topic":"VDE-AR-N 4141","question":"Welche Zusammenarbeit regelt die VDE-AR-N 4141?","answers":["Zwischen Fahrzeug und Wallbox","Zwischen Käufer und Installateur","Zwischen zwei Batteriemodulen","Zwischen Verteil- und Übertragungsnetzbetreibern"]},
-    "en":{"topic":"VDE-AR-N 4141","question":"Which cooperation does VDE-AR-N 4141 regulate?","answers":["Between vehicle and wallbox","Between buyer and installer","Between two battery modules","Between distribution and transmission grid operators"]}
+    "id":"vde4141","source":"slides/vde4141.html","correct":3,"difficulty":"medium",
+    "de":{"topic":"VDE-AR-N 4141","question":"Welche Zusammenarbeit regelt die VDE-AR-N 4141?","answers":["Netzbetreiber und Messstellenbetreiber","Hersteller und Zertifizierungsstelle","Anlagenbetreiber und Aggregator","Verteil- und Übertragungsnetzbetreiber"]},
+    "en":{"topic":"VDE-AR-N 4141","question":"Which cooperation does VDE-AR-N 4141 regulate?","answers":["Grid operator and metering operator","Manufacturer and certification body","Plant owner and aggregator","Distribution and transmission operators"]}
   },
   {
-    "id":"zerez-id","source":"slides/zerez.html","correct":0,
-    "de":{"topic":"ZEREZ","question":"Was erhält jedes in ZEREZ hinterlegte Zertifikat?","answers":["Eine eindeutige ZEREZ-ID","Eine neue Batterie","Einen kostenlosen Stromtarif","Eine zusätzliche Wallbox"]},
-    "en":{"topic":"ZEREZ","question":"What does each certificate stored in ZEREZ receive?","answers":["A unique ZEREZ ID","A new battery","A free electricity tariff","An additional wallbox"]}
+    "id":"zerez-id","source":"slides/zerez.html","correct":0,"difficulty":"medium",
+    "de":{"topic":"ZEREZ","question":"Was erhält jedes in ZEREZ hinterlegte Zertifikat?","answers":["Eine eindeutige ZEREZ-ID","Einen GAPP-Bericht","Eine Netzanschlussfreigabe","Eine EAAV-Prüfnummer"]},
+    "en":{"topic":"ZEREZ","question":"What does each certificate stored in ZEREZ receive?","answers":["A unique ZEREZ ID","A GAPP report","A grid connection approval","An EAAV test number"]}
+  },
+  {
+    "id":"laws-after-nelev","source":"slides/laws.html","correct":2,"difficulty":"hard",
+    "de":{"topic":"Netzanschluss","question":"Welcher Schritt folgt in der Netzanschluss-Kette direkt auf die NELEV?","answers":["TAB","EAAV","Zertifikate & ZEREZ","GAPP"]},
+    "en":{"topic":"Grid connection","question":"In the grid connection chain, which step follows directly after NELEV?","answers":["TAB","EAAV","Certificates & ZEREZ","GAPP"]}
+  },
+  {
+    "id":"vde4110-range","source":"slides/vde4110.html","correct":3,"difficulty":"hard",
+    "de":{"topic":"VDE-AR-N 4110","question":"Für welchen Spannungsbereich gilt die VDE-AR-N 4110 typischerweise?","answers":["230/400 V","Nur 110 kV","220 kV bis 380 kV","1 kV bis 60 kV"]},
+    "en":{"topic":"VDE-AR-N 4110","question":"Which voltage range does VDE-AR-N 4110 typically cover?","answers":["230/400 V","110 kV only","220 kV to 380 kV","1 kV to 60 kV"]}
+  },
+  {
+    "id":"eaav-parameter","source":"slides/eaav.html","correct":0,"difficulty":"hard",
+    "de":{"topic":"Konfigurationsnachweis","question":"Welcher Wert gehört typischerweise zu den bei der EAAV geprüften Parametern?","answers":["Q(U)","Die ZEREZ-ID","Das Heartbeat-Intervall","Die IP-Schutzart"]},
+    "en":{"topic":"Configuration evidence","question":"Which value is typically among the parameters checked for EAAV?","answers":["Q(U)","The ZEREZ ID","The heartbeat interval","The IP rating"]}
   }
 ]

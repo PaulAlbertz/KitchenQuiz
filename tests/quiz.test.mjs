@@ -13,7 +13,11 @@ test("all bilingual topic files are indexed, valid and have real local images", 
   assert.equal(validateQuestions(questions), questions);
   const files = (await readdir(new URL("questions/", root))).filter(file => file !== "index.json");
   assert.deepEqual([...manifest.files].sort(), files.sort());
-  assert.equal(new Set(questions.map(q => q.source)).size, questions.length);
+  assert.equal(new Set(questions.map(q => q.source)).size, 56);
+  const count = level => questions.filter(q => q.difficulty === level).length;
+  assert.deepEqual([questions.length, count("medium"), count("hard"), count("easy")], [86, 56, 20, 10]);
+  const asked = questions.map(q => q.de.question.toLowerCase());
+  assert.equal(new Set(asked).size, asked.length);
   for (const question of questions) {
     assert.match(question.source, /^slides\/[\w-]+\.html$/);
     if (question.image) await access(new URL(question.image, root));

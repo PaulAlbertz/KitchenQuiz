@@ -1,38 +1,64 @@
 [
   {
-    "id":"installation-farm","source":"slides/installationconcept.html","correct":1,
-    "de":{"topic":"Installation und Farm","question":"Was ist eine Farm im E3/DC-Installationskonzept?","answers":["Ein einzelnes Batteriemodul","Eine Installation mit mehr als einem System","Ein beliebiger Stromvertrag","Ein Übertragungsnetz"]},
-    "en":{"topic":"Installation and farm","question":"What is a farm in the E3/DC installation concept?","answers":["A single battery module","An installation with more than one system","Any electricity contract","A transmission grid"]}
+    "id":"installation-farm","source":"slides/installationconcept.html","correct":1,"difficulty":"medium",
+    "de":{"topic":"Installation und Farm","question":"Was ist eine Farm im E3/DC-Installationskonzept?","answers":["Ein Farmmanager-Gerät","Eine Installation mit mehr als einem System","Mehrere Installationen eines Besitzers","Ein einzelnes Hauskraftwerk"]},
+    "en":{"topic":"Installation and farm","question":"What is a farm in the E3/DC installation concept?","answers":["A Farmmanager device","An installation with more than one system","Several installations of one owner","A single home power station"]}
   },
   {
-    "id":"invitation-account","source":"slides/installationinvitation.html","correct":2,
-    "de":{"topic":"Installationsübergabe","question":"Was passiert mit dem Benutzerkonto bei einer Installationseinladung?","answers":["Es wird automatisch gelöscht","Es wird immer automatisch erstellt","Der Besitzer nutzt ein Konto oder registriert sich","Es wird mit allen Nachbarn geteilt"]},
-    "en":{"topic":"Installation handover","question":"What happens to the user account when an installation invitation is sent?","answers":["It is automatically deleted","It is always automatically created","The owner uses an account or registers","It is shared with all neighbours"]}
+    "id":"invitation-account","source":"slides/installationinvitation.html","correct":2,"difficulty":"medium",
+    "de":{"topic":"Installationsübergabe","question":"Was passiert mit dem Benutzerkonto bei einer Installationseinladung?","answers":["Es wird automatisch angelegt","Der Installateur legt es stellvertretend an","Besitzer nutzt ein Konto oder registriert sich","Es wird mit dem Installateurkonto verknüpft"]},
+    "en":{"topic":"Installation handover","question":"What happens to the user account when an installation invitation is sent?","answers":["It is created automatically","The installer creates it on their behalf","Owner signs in or registers","It is linked to the installer account"]}
   },
   {
-    "id":"statement-documents","source":"slides/installationstatement.html","correct":3,
-    "de":{"topic":"Inbetriebnahmeerklärung","question":"Wo stehen Erklärung und Garantieurkunde nach Abschluss bereit?","answers":["Nur im Briefkasten","Nur auf einer RFID-Karte","Nur im Stromzähler","Unter „Dokumentation“ im Portal"]},
-    "en":{"topic":"Commissioning declaration","question":"Where are the declaration and warranty certificate available after completion?","answers":["Only in the letterbox","Only on an RFID card","Only in the electricity meter","Under “Documentation” in the portal"]}
+    "id":"statement-documents","source":"slides/installationstatement.html","correct":3,"difficulty":"medium",
+    "de":{"topic":"Inbetriebnahmeerklärung","question":"Wo stehen Erklärung und Garantieurkunde nach Abschluss bereit?","answers":["Unter „Einstellungen“","Unter „Systeminformationen“","Unter „Downloads“","Unter „Dokumentation“"]},
+    "en":{"topic":"Commissioning declaration","question":"Where are the declaration and warranty certificate available after completion?","answers":["Under Settings","Under System information","Under Downloads","Under Documentation"]}
   },
   {
-    "id":"offline-threshold","source":"slides/offlineinstallation.html","correct":0,
-    "de":{"topic":"Offline im Portal","question":"Nach welcher Zeit ohne Heartbeat gilt eine Anlage im Portal als offline?","answers":["Mindestens 15 Minuten","Nach 15 Sekunden","Nach 25 Sekunden","Nach 10 Jahren"]},
-    "en":{"topic":"Offline in the portal","question":"After how long without a heartbeat is an installation considered offline in the portal?","answers":["At least 15 minutes","After 15 seconds","After 25 seconds","After 10 years"]}
+    "id":"offline-threshold","source":"slides/offlineinstallation.html","correct":0,"difficulty":"medium",
+    "de":{"topic":"Offline im Portal","question":"Nach welcher Zeit ohne Heartbeat gilt eine Anlage im Portal als offline?","answers":["Nach mindestens 15 Minuten","Nach 15 Sekunden","Nach 5 Minuten","Nach 60 Minuten"]},
+    "en":{"topic":"Offline in the portal","question":"After how long without a heartbeat is an installation considered offline in the portal?","answers":["After at least 15 minutes","After 15 seconds","After 5 minutes","After 60 minutes"]}
   },
   {
-    "id":"upgrade-prices","source":"slides/storageupgrade.html","correct":1,
-    "de":{"topic":"Storage Upgrade","question":"Wer übernimmt Beratung und Verkauf einer Speichererweiterung?","answers":["Das Portal zeigt verbindliche Preise","Der Installateur","Der Übertragungsnetzbetreiber","Der RFID-Kartenhersteller"]},
-    "en":{"topic":"Storage Upgrade","question":"Who provides advice and sells a storage expansion?","answers":["The portal displays binding prices","The installer","The transmission system operator","The RFID card manufacturer"]}
+    "id":"upgrade-prices","source":"slides/storageupgrade.html","correct":1,"difficulty":"medium",
+    "de":{"topic":"Storage Upgrade","question":"Wer übernimmt Beratung und Verkauf einer Speichererweiterung?","answers":["E3/DC direkt über das Portal","Der Installateur","Der Netzbetreiber","Der Messstellenbetreiber"]},
+    "en":{"topic":"Storage Upgrade","question":"Who provides advice and sells a storage expansion?","answers":["E3/DC directly via the portal","The installer","The grid operator","The metering point operator"]}
   },
   {
-    "id":"warranty-changes","source":"slides/warrantymanagement.html","correct":2,
-    "de":{"topic":"Garantieverwaltung","question":"Was ist bei Änderungen von Garantiedaten erforderlich?","answers":["Keine Dokumentation","Immer ein neues Hauskraftwerk","Ein nachvollziehbarer Grund","Ein neuer Netzanschluss"]},
-    "en":{"topic":"Warranty management","question":"What is required when warranty data is changed?","answers":["No documentation","Always a new home power station","A traceable reason","A new grid connection"]}
+    "id":"warranty-changes","source":"slides/warrantymanagement.html","correct":2,"difficulty":"medium",
+    "de":{"topic":"Garantieverwaltung","question":"Was ist bei Änderungen von Garantiedaten erforderlich?","answers":["Eine Unterschrift des Besitzers","Eine neue Inbetriebnahmeerklärung","Ein nachvollziehbarer Grund","Die Zustimmung des Netzbetreibers"]},
+    "en":{"topic":"Warranty management","question":"What is required when warranty data is changed?","answers":["The owner's signature","A new commissioning declaration","A traceable reason","The grid operator's approval"]}
   },
   {
-    "id":"system-warranty","source":"slides/systemgarantie.html","correct":3,
-    "de":{"topic":"Systemgarantie","question":"Wie lange gilt die E3/DC Systemgarantie laut TKS-Inhalten?","answers":["2 Jahre","5 Jahre","25 Jahre","10 Jahre"]},
-    "en":{"topic":"System warranty","question":"How long does the E3/DC system warranty last according to the TKS content?","answers":["2 years","5 years","25 years","10 years"]},
+    "id":"system-warranty","source":"slides/systemgarantie.html","correct":3,"difficulty":"medium",
+    "de":{"topic":"Systemgarantie","question":"Wie lange gilt die E3/DC Systemgarantie?","answers":["5 Jahre","8 Jahre","12 Jahre","10 Jahre"]},
+    "en":{"topic":"System warranty","question":"How long does the E3/DC system warranty last?","answers":["5 years","8 years","12 years","10 years"]},
     "image":"assets/systemgarantie.png","imageAlt":{"de":"E3/DC Systemgarantie","en":"E3/DC system warranty"}
+  },
+  {
+    "id":"offline-heartbeat","source":"slides/offlineinstallation.html","correct":0,"difficulty":"hard",
+    "de":{"topic":"Offline im Portal","question":"In welchem Intervall sendet eine Anlage normalerweise ihren Heartbeat ans Portal?","answers":["Alle 15 Sekunden","Alle 15 Minuten","Alle 60 Sekunden","Alle 5 Minuten"]},
+    "en":{"topic":"Offline in the portal","question":"How often does an installation normally send its heartbeat to the portal?","answers":["Every 15 seconds","Every 15 minutes","Every 60 seconds","Every 5 minutes"]}
+  },
+  {
+    "id":"upgrade-suggestions","source":"slides/storageupgrade.html","correct":1,"difficulty":"hard",
+    "de":{"topic":"Storage Upgrade","question":"Welche Vorschläge kann Storage Upgrade für einen Speicher machen?","answers":["Basis, Plus, Pro","Minimum, empfohlen, groß","Klein, mittel, Infinity","Modul, Power Kit, Farm"]},
+    "en":{"topic":"Storage Upgrade","question":"Which suggestions can Storage Upgrade make for a storage system?","answers":["Basic, Plus, Pro","Minimum, recommended, large","Small, medium, Infinity","Module, Power Kit, Farm"]}
+  },
+  {
+    "id":"easy-warranty-cycles","source":"slides/systemgarantie.html","correct":3,"difficulty":"easy",
+    "de":{"topic":"Systemgarantie","question":"Zählt die E3/DC Systemgarantie die Ladezyklen der Batterie mit?","answers":["Ja, ein Zyklus pro Geburtstag","Ja, laden nur montags","Ja, maximal sieben Zyklen","Nein, keine Zyklenbegrenzung"]},
+    "en":{"topic":"System warranty","question":"Does the E3/DC system warranty count the battery's charge cycles?","answers":["Yes, one cycle per birthday","Yes, charging on Mondays only","Yes, seven cycles maximum","No, no cycle limitation"]},
+    "image":"assets/systemgarantie.png","imageAlt":{"de":"E3/DC Systemgarantie","en":"E3/DC system warranty"}
+  },
+  {
+    "id":"easy-offline-lights","source":"slides/offlineinstallation.html","correct":0,"difficulty":"easy",
+    "de":{"topic":"Offline im Portal","question":"Das Portal meldet „offline“. Gehen im Haus jetzt automatisch die Lichter aus?","answers":["Nein, es geht um die Portalverbindung","Ja, sofort Kerzen holen","Ja, aber nur in der Küche","Nur wenn der Kühlschrank zuschaut"]},
+    "en":{"topic":"Offline in the portal","question":"The portal says offline. Do the lights at home automatically go out now?","answers":["No, it is about portal connectivity","Yes, fetch the candles","Yes, but only in the kitchen","Only if the fridge is watching"]}
+  },
+  {
+    "id":"easy-statement-signatures","source":"slides/installationstatement.html","correct":0,"difficulty":"easy",
+    "de":{"topic":"Inbetriebnahmeerklärung","question":"Wie viele Unterschriften braucht die digitale Inbetriebnahmeerklärung?","answers":["Keine","Drei, mit Füller","Eine pro Batteriemodul","Zwölf, notariell beglaubigt"]},
+    "en":{"topic":"Commissioning declaration","question":"How many signatures does the digital commissioning declaration need?","answers":["None","Three, with a fountain pen","One per battery module","Twelve, notarized"]}
   }
 ]

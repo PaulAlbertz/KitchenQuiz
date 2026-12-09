@@ -115,7 +115,7 @@ async function main() {
         await decode(page.locator("#qr-code"), url);
       }
       if (screenshotDir && viewport.width === 390) await page.screenshot({ path: path.join(screenshotDir, "quiz-mobile.png"), fullPage: true });
-      console.log(`All 56 questions fit; all 55 QR destinations decode at ${viewport.width}x${viewport.height}.`);
+      console.log(`All ${questions.length} questions fit; all 55 QR destinations decode at ${viewport.width}x${viewport.height}.`);
     }
     assert.deepEqual(errors, []);
     await page.close();

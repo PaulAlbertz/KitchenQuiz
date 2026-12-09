@@ -53,6 +53,7 @@ und ihren Dateinamen in `questions/index.json` eintragen.
     "answers": ["261 kWh", "125 kWh", "63 kWh", "1.5 kWh"]
   },
   "correct": 0,
+  "difficulty": "medium",
   "image": "assets/qntm.png",
   "imageAlt": { "de": "qntm Gewerbespeicher", "en": "qntm commercial storage" }
 }
@@ -63,13 +64,17 @@ und ihren Dateinamen in `questions/index.json` eintragen.
 Reihenfolge stehen. Jede Frage benötigt eine eindeutige ID, eine Quellenangabe,
 beide Übersetzungen und genau vier unterschiedliche Antwortmöglichkeiten.
 Bilder sind optional: `image` und `imageAlt` gemeinsam weglassen.
+`difficulty` ist optional und dient der Pflege: `easy`, `medium` oder `hard`.
 Eigene PNG/JPG/WebP-Bilder in `assets/` ablegen; Dateinamen ohne Leerzeichen verwenden.
 Texte kurz halten, damit sie aus der Entfernung innerhalb von 20 Sekunden lesbar sind.
 Produktnamen immer **qntm**, **edsn**, **efy** und **EM 360°** schreiben.
 
 ## Quellen und Pflege
 
-Die 56 Fragen wurden aus den 56 deutsch-/englischsprachigen TKS-Slides abgeleitet.
+Die 86 Fragen wurden aus den 56 deutsch-/englischsprachigen TKS-Slides abgeleitet:
+56 mittelschwere Fragen (eine pro Slide), 20 besonders schwere und 10 besonders
+leichte, humorvoll formulierte Fragen. Mehrere Fragen können dieselbe Slide und
+damit denselben QR-Code und dasselbe Bild nutzen.
 `source` verweist auf die ursprüngliche Slide im bereitgestellten TKS-Ordner;
 die Slides selbst sind nicht Bestandteil der veröffentlichten Website.
 Bilder stammen ebenfalls aus TKS; das weiß-grüne SVG-Logo wurde separat vom

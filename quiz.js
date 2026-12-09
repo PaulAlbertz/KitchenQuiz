@@ -44,6 +44,9 @@ export function validateQuestions(questions) {
     if (!Number.isInteger(question.correct) || question.correct < 0 || question.correct > 3) {
       throw new Error(`${question.id}: correct must be an answer index from 0 to 3.`);
     }
+    if (question.difficulty !== undefined && !["easy", "medium", "hard"].includes(question.difficulty)) {
+      throw new Error(`${question.id}: difficulty must be easy, medium or hard.`);
+    }
     if (question.image && (!/^assets\/[\w.-]+\.(png|jpg|jpeg|webp)$/i.test(question.image) ||
         !nonempty(question.imageAlt?.de) || !nonempty(question.imageAlt?.en))) {
       throw new Error(`${question.id}: image must be a local asset with German and English alt text.`);

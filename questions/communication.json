@@ -1,28 +1,33 @@
 [
   {
-    "id":"can-messages","source":"slides/canbus.html","correct":2,
-    "de":{"topic":"CAN Bus","question":"Wie wählen CAN-Geräte relevante Nachrichten aus?","answers":["Über den Strompreis","Über den Dateinamen","Über Message IDs","Über die Bildschirmauflösung"]},
-    "en":{"topic":"CAN Bus","question":"How do CAN devices identify relevant messages?","answers":["By electricity price","By file name","By message IDs","By screen resolution"]}
+    "id":"can-messages","source":"slides/canbus.html","correct":2,"difficulty":"medium",
+    "de":{"topic":"CAN Bus","question":"Wie wählen CAN-Geräte relevante Nachrichten aus?","answers":["Über IP-Adressen","Über Register-Adressen","Über Message IDs","Über Zertifikate"]},
+    "en":{"topic":"CAN Bus","question":"How do CAN devices identify relevant messages?","answers":["By IP address","By register address","By message IDs","By certificates"]}
   },
   {
-    "id":"modbus-registers","source":"slides/modbus.html","correct":3,
-    "de":{"topic":"Modbus TCP","question":"Wie werden Daten bei Modbus TCP gelesen und geschrieben?","answers":["Über QR-Codes","Über Sprachbefehle","Über Papierformulare","Über Register"]},
-    "en":{"topic":"Modbus TCP","question":"How is data read and written with Modbus TCP?","answers":["Using QR codes","Using voice commands","Using paper forms","Using registers"]}
+    "id":"modbus-registers","source":"slides/modbus.html","correct":3,"difficulty":"medium",
+    "de":{"topic":"Modbus TCP","question":"Wie werden Daten bei Modbus TCP gelesen und geschrieben?","answers":["Über semantische Datenmodelle","Über Message IDs","Über Zertifikate","Über Register"]},
+    "en":{"topic":"Modbus TCP","question":"How is data read and written with Modbus TCP?","answers":["Via semantic data models","Via message IDs","Via certificates","Via registers"]}
   },
   {
-    "id":"eebus-models","source":"slides/eebus.html","correct":0,
-    "de":{"topic":"EEBus","question":"Was ermöglicht EEBus zwischen Energiesystemen verschiedener Hersteller?","answers":["Standardisierte Datenmodelle","Einheitliche Batteriegehäuse","Identische Stromtarife","Mechanische Netztrennung"]},
-    "en":{"topic":"EEBus","question":"What does EEBus enable between energy systems from different manufacturers?","answers":["Standardised data models","Uniform battery enclosures","Identical electricity tariffs","Mechanical grid disconnection"]}
+    "id":"eebus-models","source":"slides/eebus.html","correct":0,"difficulty":"medium",
+    "de":{"topic":"EEBus","question":"Was ermöglicht EEBus zwischen Energiesystemen verschiedener Hersteller?","answers":["Standardisierte Datenmodelle","Einfache Register-Tabellen","Deterministische Message IDs","Unverschlüsselte Befehle"]},
+    "en":{"topic":"EEBus","question":"What does EEBus enable between energy systems from different manufacturers?","answers":["Standardized data models","Simple register tables","Deterministic message IDs","Unencrypted commands"]}
   },
   {
-    "id":"ocpp-link","source":"slides/ocpp.html","correct":1,
-    "de":{"topic":"OCPP","question":"Welche Verbindung beschreibt OCPP?","answers":["Fahrzeug zu Ladekabel","Wallbox zu externem Backend","Batteriezelle zu Kühlsystem","PV-Modul zu Dachhalterung"]},
-    "en":{"topic":"OCPP","question":"Which connection does OCPP describe?","answers":["Vehicle to charging cable","Wallbox to external backend","Battery cell to cooling system","PV module to roof mounting"]}
+    "id":"ocpp-link","source":"slides/ocpp.html","correct":1,"difficulty":"medium",
+    "de":{"topic":"OCPP","question":"Welche Verbindung beschreibt OCPP?","answers":["Fahrzeug zu Wallbox","Wallbox zu externem Backend","Wallbox zu Smart Meter Gateway","Wechselrichter zu Batterie"]},
+    "en":{"topic":"OCPP","question":"Which connection does OCPP describe?","answers":["Vehicle to wallbox","Wallbox to external backend","Wallbox to Smart Meter Gateway","Inverter to battery"]}
   },
   {
-    "id":"smgw-role","source":"slides/smgw.html","correct":2,
-    "de":{"topic":"Smart Meter Gateway","question":"Was ist die zentrale Aufgabe eines Smart Meter Gateways?","answers":["Solarstrom erzeugen","Die Batterie direkt kühlen","Mess- und Steuersignale sicher übertragen","Den Netzanschluss mechanisch trennen"]},
-    "en":{"topic":"Smart Meter Gateway","question":"What is the main task of a Smart Meter Gateway?","answers":["Generate solar power","Directly cool the battery","Securely transmit meter and control signals","Mechanically disconnect the grid connection"]},
+    "id":"smgw-role","source":"slides/smgw.html","correct":2,"difficulty":"medium",
+    "de":{"topic":"Smart Meter Gateway","question":"Was ist die zentrale Aufgabe eines Smart Meter Gateways?","answers":["Die Anlage selbst regeln","Den Strom selbst messen","Mess- und Steuersignale sicher übertragen","Die Anlage am NAP trennen"]},
+    "en":{"topic":"Smart Meter Gateway","question":"What is the main task of a Smart Meter Gateway?","answers":["Control the plant itself","Measure the current itself","Securely transmit metering and control signals","Disconnect the plant at the NAP"]},
     "image":"assets/smgw.png","imageAlt":{"de":"Smart Meter Gateway","en":"Smart Meter Gateway"}
+  },
+  {
+    "id":"easy-ocpp-name","source":"slides/ocpp.html","correct":1,"difficulty":"easy",
+    "de":{"topic":"OCPP","question":"Was steckt im Namen OCPP? Kleiner Tipp: Es geht ums Laden.","answers":["Only Coffee Per Person","Open Charge Point Protocol","Official Cable Pulling Procedure","Open Cookie Preference Protocol"]},
+    "en":{"topic":"OCPP","question":"What does OCPP stand for? Small hint: it is about charging.","answers":["Only Coffee Per Person","Open Charge Point Protocol","Official Cable Pulling Procedure","Open Cookie Preference Protocol"]}
   }
 ]

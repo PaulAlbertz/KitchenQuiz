@@ -36,8 +36,8 @@
   },
   {
     "id":"vde4110","source":"slides/vde4110.html","correct":1,"difficulty":"medium",
-    "de":{"topic":"VDE-AR-N 4110","question":"Welche Anschlussregel ist für die Mittelspannung maßgeblich?","answers":["VDE-AR-N 4105","VDE-AR-N 4110","VDE-AR-N 4120","VDE-AR-N 4141"]},
-    "en":{"topic":"VDE-AR-N 4110","question":"Which connection rule applies to medium voltage?","answers":["VDE-AR-N 4105","VDE-AR-N 4110","VDE-AR-N 4120","VDE-AR-N 4141"]}
+    "de":{"topic":"VDE-AR-N 4110","question":"Für welchen Netzanschluss gilt die VDE-AR-N 4110?","answers":["Anschluss an die Niederspannung","Anschluss an die Mittelspannung","Anschluss an die Hochspannung","Anschluss an die Höchstspannung"]},
+    "en":{"topic":"VDE-AR-N 4110","question":"Which grid connection does VDE-AR-N 4110 cover?","answers":["Connection to low voltage","Connection to medium voltage","Connection to high voltage","Connection to extra-high voltage"]}
   },
   {
     "id":"vde4120","source":"slides/vde4120.html","correct":2,"difficulty":"medium",
@@ -66,7 +66,7 @@
   },
   {
     "id":"eaav-parameter","source":"slides/eaav.html","correct":0,"difficulty":"hard",
-    "de":{"topic":"Konfigurationsnachweis","question":"Welcher Wert gehört typischerweise zu den bei der EAAV geprüften Parametern?","answers":["Q(U)","Die ZEREZ-ID","Das Heartbeat-Intervall","Die IP-Schutzart"]},
-    "en":{"topic":"Configuration evidence","question":"Which value is typically among the parameters checked for EAAV?","answers":["Q(U)","The ZEREZ ID","The heartbeat interval","The IP rating"]}
+    "de":{"topic":"Konfigurationsnachweis","question":"Welche bei der EAAV geprüfte Einstellung betrifft die Blindleistungsregelung?","answers":["Q(U)-Kennlinie","Wirkleistungsbegrenzung","Frequenzschwelle des Schutzes","Wiederzuschaltbedingung"]},
+    "en":{"topic":"Configuration evidence","question":"Which setting checked under EAAV concerns reactive power control?","answers":["Q(U) characteristic curve","Active power limit","Protection frequency threshold","Reconnection condition"]}
   }
 ]

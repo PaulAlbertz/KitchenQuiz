@@ -11,8 +11,8 @@
   },
   {
     "id":"eebus-models","source":"slides/eebus.html","correct":0,"difficulty":"medium",
-    "de":{"topic":"EEBus","question":"Was ermöglicht EEBus zwischen Energiesystemen verschiedener Hersteller?","answers":["Standardisierte Datenmodelle","Einfache Register-Tabellen","Deterministische Message IDs","Unverschlüsselte Befehle"]},
-    "en":{"topic":"EEBus","question":"What does EEBus enable between energy systems from different manufacturers?","answers":["Standardized data models","Simple register tables","Deterministic message IDs","Unencrypted commands"]}
+    "de":{"topic":"EEBus","question":"Wie beschreibt EEBus Energiedaten für den herstellerübergreifenden Austausch?","answers":["Mit standardisierten semantischen Modellen","Mit einfachen Registertabellen","Mit fest zugeordneten CAN-Message-IDs","Mit herstellerspezifischen Rohdaten"]},
+    "en":{"topic":"EEBus","question":"How does EEBus describe energy data for exchange between manufacturers?","answers":["Using standardized semantic models","Using simple register tables","Using predefined CAN message IDs","Using manufacturer-specific raw data"]}
   },
   {
     "id":"ocpp-link","source":"slides/ocpp.html","correct":1,"difficulty":"medium",

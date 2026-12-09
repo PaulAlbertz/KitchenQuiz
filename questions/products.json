@@ -103,14 +103,14 @@
   },
   {
     "id":"easy-efy-name","source":"slides/efy.html","correct":0,"difficulty":"easy",
-    "de":{"topic":"efy","question":"Wie heißt die E3/DC Wallbox, die dein E-Auto mit Sonnenstrom füttert?","answers":["efy","qntm","one","EM 360°"]},
-    "en":{"topic":"efy","question":"What is the name of the E3/DC wallbox that feeds your EV with sunshine?","answers":["efy","qntm","one","EM 360°"]},
+    "de":{"topic":"efy","question":"Wie heißt die E3/DC Wallbox, die dein E-Auto mit Sonnenstrom füttert?","answers":["efy","Sonnen-Toaster","Blitzbanane","Kabelkobold"]},
+    "en":{"topic":"efy","question":"What is the name of the E3/DC wallbox that feeds your EV with sunshine?","answers":["efy","Solar toaster","Lightning banana","Cable goblin"]},
     "image":"assets/efy.png","imageAlt":{"de":"efy Wallbox","en":"efy wallbox"}
   },
   {
     "id":"easy-qntm-footprint","source":"slides/qntm.html","correct":1,"difficulty":"easy",
-    "de":{"topic":"qntm","question":"Platzfrage: Auf wie viel Stellfläche passen beim qntm 261 kWh?","answers":["Ein Tennisplatz","1,5 m²","Ein halbes Fußballfeld","Eine ganze Lagerhalle"]},
-    "en":{"topic":"qntm","question":"Space check: how much floor space does qntm need for 261 kWh?","answers":["A tennis court","1.5 m²","Half a football pitch","An entire warehouse"]},
+    "de":{"topic":"qntm","question":"Wie viel Stellfläche braucht ein qntm mit 261 kWh nutzbarer Energie?","answers":["Einen Tennisplatz","Nur 1,5 m²","Ein halbes Fußballfeld","Eine ganze Lagerhalle"]},
+    "en":{"topic":"qntm","question":"How much floor space does a qntm with 261 kWh of usable energy need?","answers":["A tennis court","Only 1.5 m²","Half a football pitch","An entire warehouse"]},
     "image":"assets/qntm.png","imageAlt":{"de":"qntm Gewerbespeicher","en":"qntm commercial storage"}
   },
   {

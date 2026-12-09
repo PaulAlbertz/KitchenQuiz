@@ -1,8 +1,8 @@
 [
   {
     "id":"day-ahead","source":"slides/electricitymarket.html","correct":3,"difficulty":"medium",
-    "de":{"topic":"Strommarkt","question":"Für welchen Zeitraum wird am Day-Ahead-Markt Strom gehandelt?","answers":["Für die laufende Viertelstunde","Für den nächsten Monat","Kurz vor der Lieferung","Für den Folgetag"]},
-    "en":{"topic":"Electricity market","question":"For which period is electricity traded on the day-ahead market?","answers":["For the current quarter hour","For the next month","Shortly before delivery","For the following day"]}
+    "de":{"topic":"Strommarkt","question":"Für welchen Lieferzeitraum wird am Day-Ahead-Markt Strom gehandelt?","answers":["Für den laufenden Tag","Für den nächsten Monat","Für die nächste Woche","Für den Folgetag"]},
+    "en":{"topic":"Electricity market","question":"For which delivery period is electricity traded on the day-ahead market?","answers":["For the current day","For the next month","For the next week","For the following day"]}
   },
   {
     "id":"power-fix","source":"slides/ai360powerfix.html","correct":0,"difficulty":"medium",

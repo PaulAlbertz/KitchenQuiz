@@ -18,13 +18,13 @@
   },
   {
     "id":"ems-software","source":"slides/qntmglossary.html","correct":2,"difficulty":"medium",
-    "de":{"topic":"Energiemanagement","question":"Was bezeichnet EMS im qntm-Glossar?","answers":["Ein virtuelles Kraftwerk","Die lokale Controller-Hardware","Software zur Energiekoordination","Ein Bündler von Anlagen am Markt"]},
-    "en":{"topic":"Energy management","question":"What does EMS refer to in the qntm glossary?","answers":["A virtual power plant","The local controller hardware","Software coordinating energy","A market pooler of assets"]}
+    "de":{"topic":"Energiemanagement","question":"Was bezeichnet EMS im qntm-Glossar?","answers":["Ein virtuelles Kraftwerk","Die lokale Controller-Hardware","Software zur Steuerung der Energieflüsse","Einen Aggregator für dezentrale Anlagen"]},
+    "en":{"topic":"Energy management","question":"What does EMS refer to in the qntm glossary?","answers":["A virtual power plant","The local controller hardware","Software controlling energy flows","An aggregator of distributed energy assets"]}
   },
   {
     "id":"qntm-btm-use","source":"slides/qntmusecases.html","correct":3,"difficulty":"medium",
-    "de":{"topic":"qntm-Anwendungen","question":"Welche Anwendung gehört zu Behind-the-Meter?","answers":["Arbitrage am Strommarkt","Netzdienstleistungen anbieten","Flexibilität für das Netz","Lastspitzen begrenzen"]},
-    "en":{"topic":"qntm applications","question":"Which application belongs to behind-the-meter use?","answers":["Arbitrage on the power market","Providing grid services","Flexibility for the grid","Reducing peak demand"]},
+    "de":{"topic":"qntm-Anwendungen","question":"Was bedeutet Peak Shaving als Behind-the-Meter-Anwendung?","answers":["Strom zu günstigen Zeiten kaufen","Solarstrom am Markt verkaufen","Die Netzfrequenz stabilisieren","Lastspitzen beim Netzbezug kappen"]},
+    "en":{"topic":"qntm applications","question":"What does peak shaving mean as a behind-the-meter application?","answers":["Buying electricity when prices are low","Selling solar power on the market","Stabilizing grid frequency","Cutting peaks in power drawn from the grid"]},
     "image":"assets/qntm.png","imageAlt":{"de":"qntm Gewerbespeicher","en":"qntm commercial storage"}
   },
   {

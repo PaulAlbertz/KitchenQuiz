@@ -64,8 +64,8 @@
   },
   {
     "id":"na-threshold","source":"slides/anlagenschutz.html","correct":2,"difficulty":"hard",
-    "de":{"topic":"Netz- und Anlagenschutz","question":"Welcher übliche Schwellenwert nach VDE-AR-N 4105 macht typischerweise zentralen NA-Schutz nötig?","answers":["135 kVA","125 kVA","30 kVA","13,5 kVA"]},
-    "en":{"topic":"Grid and plant protection","question":"Which common VDE-AR-N 4105 threshold typically makes central NA protection necessary?","answers":["135 kVA","125 kVA","30 kVA","13.5 kVA"]}
+    "de":{"topic":"Netz- und Anlagenschutz","question":"Ab welcher Summe der maximalen Scheinleistungen ist nach VDE-AR-N 4105 in der Regel zentraler NA-Schutz nötig?","answers":["Über 135 kVA","Über 125 kVA","Über 30 kVA","Über 13,5 kVA"]},
+    "en":{"topic":"Grid and plant protection","question":"Above what total maximum apparent power is central NA protection generally required under VDE-AR-N 4105?","answers":["Above 135 kVA","Above 125 kVA","Above 30 kVA","Above 13.5 kVA"]}
   },
   {
     "id":"na-coupling-switch","source":"slides/anlagenschutz.html","correct":3,"difficulty":"hard",
@@ -79,8 +79,8 @@
   },
   {
     "id":"ugs-measurement-point","source":"slides/ugs.html","correct":2,"difficulty":"hard",
-    "de":{"topic":"Übergabestation","question":"Was gilt für den Messpunkt des zentralen NA-Schutzes an der ÜGS?","answers":["Er muss exakt in der ÜGS liegen","Er liegt immer am Wechselrichter","Er darf nach Abstimmung abweichen","Er liegt immer im SMGW"]},
-    "en":{"topic":"Transfer station","question":"What applies to the measurement point of central NA protection at the ÜGS?","answers":["It must be exactly inside the ÜGS","It is always at the inverter","It may differ if agreed","It is always in the SMGW"]},
+    "de":{"topic":"Übergabestation","question":"Wann darf der Messpunkt des zentralen NA-Schutzes von der ÜGS abweichen?","answers":["Sobald der Installateur zustimmt","Sobald der Anlagenbetreiber zustimmt","Wenn technisch sinnvoll und vom VNB genehmigt","Wenn der Wechselrichter eigenen NA-Schutz hat"]},
+    "en":{"topic":"Transfer station","question":"When may central NA protection use a measurement point away from the transfer station?","answers":["As soon as the installer agrees","As soon as the plant operator agrees","If sensible and approved by the grid operator","If the inverter has its own NA protection"]},
     "image":"assets/ugs.jpg","imageAlt":{"de":"Übergabestation","en":"Transfer station"}
   },
   {
